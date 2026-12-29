@@ -1,0 +1,41 @@
+$ scripts/test_gate.sh good
+Training tickets: 900, test tickets: 300
+Trained on 900 tickets
+{
+  "accuracy": 0.92,
+  "macro_f1": 0.9193,
+  "recall": {
+    "Account access": 0.8939,
+    "Billing": 0.9833,
+    "Delivery": 0.9166,
+    "General enquiry": 0.9,
+    "Technical issue": 0.9074
+  },
+  "test_tickets": 300
+}
+PASSED: the model can be registered
+exit code: 0
+
+$ scripts/test_gate.sh bad
+Training tickets: 900, test tickets: 300
+Trained on 900 tickets
+{
+  "accuracy": 0.18,
+  "macro_f1": 0.1784,
+  "recall": {
+    "Account access": 0.1666,
+    "Billing": 0.2166,
+    "Delivery": 0.1166,
+    "General enquiry": 0.25,
+    "Technical issue": 0.1481
+  },
+  "test_tickets": 300
+}
+REJECTED: the model must not be registered
+- macro F1 is 0.1784, minimum is 0.85
+- recall for Account access is 0.1666, minimum is 0.8
+- recall for Billing is 0.2166, minimum is 0.8
+- recall for Delivery is 0.1166, minimum is 0.8
+- recall for General enquiry is 0.25, minimum is 0.8
+- recall for Technical issue is 0.1481, minimum is 0.8
+exit code: 1

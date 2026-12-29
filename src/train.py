@@ -20,9 +20,14 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--train", default="build/data/train.csv")
     parser.add_argument("--model-dir", default="build/model")
+    parser.add_argument(
+        "--shuffle-labels", action="store_true", help="train a deliberately bad model to test the quality gate"
+    )
     args = parser.parse_args()
 
     train = pd.read_csv(args.train)
+    if args.shuffle_labels:
+        train["category"] = train["category"].sample(frac=1, random_state=42).to_numpy()
     model = build_model().fit(train["text"], train["category"])
     output = Path(args.model_dir)
     output.mkdir(parents=True, exist_ok=True)

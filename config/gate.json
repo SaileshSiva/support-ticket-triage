@@ -1,0 +1,5 @@
+{
+  "min_macro_f1": 0.85,
+  "min_category_recall": 0.80,
+  "categories": ["Account access", "Billing", "Delivery", "General enquiry", "Technical issue"]
+}
