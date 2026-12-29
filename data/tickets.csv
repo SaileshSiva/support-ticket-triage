@@ -1,0 +1,1201 @@
+ticket_id,text,category,wording_id
+T0001,"Hi, A payment of $278.48 went out after I cancelled my plan. I have contacted you before about this.",Billing,Billing-2-4
+T0002,"Hello, Tracking says delivered but I never received the parcel. Can someone look into this?",Delivery,Delivery-3-4
+T0003,"Good morning, Is your shop open during the holidays? By the way, I should update my password soon. My name is Ayesha Rajan.",General enquiry,General enquiry-0-3
+T0004,"Hello, I am still waiting for my refund of $184.39. By the way, I should update my password soon. Ayesha Jayasuriya, ayesha.jayasuriya45@example.com, +1 202 555 0182",Billing,Billing-1-1
+T0005,"Good morning, Which tablet do you recommend for a beginner? This is urgent.",General enquiry,General enquiry-4-0
+T0006,"Good morning, Can I return a smart watch if I don't like it? Also, logging in took me a few tries. Tharindu Lopez, tharindu.lopez59@example.com, +1 202 555 0175",General enquiry,General enquiry-6-2
+T0007,"Hi, The courier missed the delivery slot. Also, the bill looked a bit high. You can reach me at nimal.jayasuriya25@example.com.",Delivery,Delivery-7-0
+T0008,"Hello, I am not able to sign in to my account. Also, do you have any new products? Can someone look into this?",Account access,Account access-3-4
+T0009,"Good morning, Do you offer a student discount?",General enquiry,General enquiry-5-0
+T0010,Which keyboard is best for travel? Call me on +1 202 555 0113. This is urgent.,General enquiry,General enquiry-4-2
+T0011,"Hello, The update stops at 90 percent with an error. Please help.",Technical issue,Technical issue-5-1
+T0012,"Dear support, Can I visit a shop to try the speaker? Please help.",General enquiry,General enquiry-1-3
+T0013,"Hi, The app crashes when I open it. By the way, I should update my password soon. Sofia Perera, sofia.perera73@example.com, +1 202 555 0182 This is urgent.",Technical issue,Technical issue-0-0
+T0014,"I don't recognise a charge of $136.97 from you. Kasun Nazeer, kasun.nazeer22@example.com, +1 202 555 0117 Thanks.",Billing,Billing-7-0
+T0015,"Hi, What time does the store close? Please help.",General enquiry,General enquiry-0-2
+T0016,"Good morning, I hear only noise when I use the speaker.",Technical issue,Technical issue-6-3
+T0017,"Good morning, My speaker stopped working and will not switch on. Tharindu Bandara, tharindu.bandara59@example.com, +1 202 555 0101 Please help.",Technical issue,Technical issue-2-4
+T0018,"Hello, Which smart watch is best for travel? Priya Silva, priya.silva19@example.com, +1 202 555 0151 I have contacted you before about this.",General enquiry,General enquiry-4-2
+T0019,"Hello, Can I exchange the headset for another model? Can someone look into this?",General enquiry,General enquiry-6-4
+T0020,"My account was suspended and I don't know why. Daniel Kumar, daniel.kumar35@example.com, +1 202 555 0172 Please help.",Account access,Account access-7-0
+T0021,"Dear support, My account was suspended and I don't know why. This is urgent.",Account access,Account access-7-0
+T0022,"Good morning, Since the update the app crashes on my phone. This is urgent.",Technical issue,Technical issue-0-3
+T0023,"I need to change the email address I use to log in. By the way, your website had an error yesterday. Call me on +1 202 555 0162.",Account access,Account access-6-0
+T0024,"Hello, Stop charging my card, I cancelled last month. You can reach me at meera.rajan59@example.com. Can someone look into this?",Billing,Billing-2-3
+T0025,"I have lost my password and can't log in. Sofia Bandara, sofia.bandara18@example.com, +1 202 555 0150 This is urgent.",Account access,Account access-0-4
+T0026,"Hi, The smart watch I ordered has not been delivered yet. By the way, are you open this weekend?",Delivery,Delivery-0-4
+T0027,"Dear support, The package was open and wet on arrival. Meera Brown, meera.brown44@example.com, +1 202 555 0195 Thanks.",Delivery,Delivery-2-3
+T0028,"Hello, My camera will not turn on. You can reach me at fathima.lopez73@example.com. Can someone look into this?",Technical issue,Technical issue-2-0
+T0029,"Good morning, Is the newer headset model better? My name is Sofia Kumar. This is urgent.",General enquiry,General enquiry-4-4
+T0030,"Hello, There is no tracking update for my package. Ayesha Nazeer, ayesha.nazeer27@example.com, +1 202 555 0139 Thanks.",Delivery,Delivery-1-4
+T0031,"Hello, The order is going to my old address. Also, the bill looked a bit high. This is urgent.",Delivery,Delivery-6-2
+T0032,"Good morning, My speaker screen is frozen and does not respond. By the way, the courier was hard to reach. I have contacted you before about this.",Technical issue,Technical issue-4-2
+T0033,My smart watch screen is frozen and does not respond. Thanks.,Technical issue,Technical issue-4-2
+T0034,"Dear support, Please help me reset the password for my account. Also, the app has been a bit slow. You can reach me at nimal.jayasuriya53@example.com. Thanks.",Account access,Account access-0-3
+T0035,The discount code did not reduce the price. Can someone look into this?,Billing,Billing-6-0
+T0036,The site gives an unknown error when I search. I have contacted you before about this.,Technical issue,Technical issue-1-4
+T0037,Do you have a store in Colombo? Call me on +1 202 555 0188. Can someone look into this?,General enquiry,General enquiry-1-0
+T0038,"The headset battery does not charge any more. Also, the bill looked a bit high. This is urgent.",Technical issue,Technical issue-7-1
+T0039,My profile has disappeared and I can't sign in. I have contacted you before about this.,Account access,Account access-7-3
+T0040,"Good morning, Is there a discount for buying more than one tablet? My name is Priya Kumar. I have contacted you before about this.",General enquiry,General enquiry-5-3
+T0041,"Hello, Do you sell gift cards? This is urgent.",General enquiry,General enquiry-7-0
+T0042,"Dear support, I forgot my password. Ruwan Rajan, ruwan.rajan20@example.com, +1 202 555 0106 Can someone look into this?",Account access,Account access-0-0
+T0043,"Hi, I can't install the new version of the app. Sofia Fernando, sofia.fernando95@example.com, +1 202 555 0193 This is urgent.",Technical issue,Technical issue-5-2
+T0044,"Hello, Are you open on Sunday? I also have a small question about my last payment.",General enquiry,General enquiry-0-1
+T0045,"Dear support, I paid once but was billed twice. Please help.",Billing,Billing-0-4
+T0046,"Hello, The refund for order 5930 has not reached my bank. Sofia Lopez, sofia.lopez84@example.com, +1 202 555 0141 Can someone look into this?",Billing,Billing-1-2
+T0047,"Hi, Can you recommend a speaker for my daughter? Call me on +1 202 555 0163.",General enquiry,General enquiry-4-3
+T0048,"Dear support, Can businesses place bulk orders with you? Call me on +1 202 555 0161.",General enquiry,General enquiry-7-2
+T0049,"Hi, The audio on the keyboard is broken. This is urgent.",Technical issue,Technical issue-6-2
+T0050,"I need an invoice for order 6053. By the way, I should update my password soon. Thanks.",Billing,Billing-4-0
+T0051,"Hello, What is the address of your store? My name is Tharindu Silva. This is urgent.",General enquiry,General enquiry-1-4
+T0052,"Hello, Is the headset available in black? My name is Ayesha Kumar. Thanks.",General enquiry,General enquiry-2-1
+T0053,"Good morning, I can't find the receipt for the $217.06 I paid. Call me on +1 202 555 0103. Please help.",Billing,Billing-4-3
+T0054,"Hello, The verification code is not sent to my phone. Ayesha Nazeer, ayesha.nazeer45@example.com, +1 202 555 0157 I have contacted you before about this.",Account access,Account access-4-0
+T0055,"Good morning, There are two payments for the same order on my card. Also, logging in took me a few tries. I have contacted you before about this.",Billing,Billing-0-1
+T0056,"Good morning, Please unlock my account. By the way, your website had an error yesterday. You can reach me at ruwan.brown47@example.com. This is urgent.",Account access,Account access-2-1
+T0057,"Hello, The software update failed. My name is Daniel Silva.",Technical issue,Technical issue-5-0
+T0058,Do you have special offers for new customers? Please help.,General enquiry,General enquiry-5-4
+T0059,"Dear support, The smart watch will not connect to my wifi. I have contacted you before about this.",Technical issue,Technical issue-3-1
+T0060,"Dear support, The courier missed the delivery slot. My name is Fathima Brown. Please help.",Delivery,Delivery-7-0
+T0061,"Good morning, I got a login alert that was not me, please secure my account. I have contacted you before about this.",Account access,Account access-5-2
+T0062,"Good morning, The order is going to my old address. Kasun Silva, kasun.silva55@example.com, +1 202 555 0131",Delivery,Delivery-6-2
+T0063,"Dear support, My card payment was declined. By the way, the courier was hard to reach. Call me on +1 202 555 0156. Can someone look into this?",Billing,Billing-5-0
+T0064,"Hi, I lost my phone and can't get the verification code. My name is Ayesha Nazeer. This is urgent.",Account access,Account access-4-3
+T0065,"Dear support, Order 2310 is marked as delivered but it is not here. Sofia Brown, sofia.brown98@example.com, +1 202 555 0119 Please help.",Delivery,Delivery-3-1
+T0066,"Good morning, I can't track order 3853, the number is not valid. Thanks.",Delivery,Delivery-1-3
+T0067,"Good morning, I typed the wrong delivery address. You can reach me at ayesha.perera20@example.com. This is urgent.",Delivery,Delivery-6-3
+T0068,"Hello, I hear only noise when I use the tablet. I have contacted you before about this.",Technical issue,Technical issue-6-3
+T0069,"What is this fee on my card statement? By the way, your website had an error yesterday. My name is Priya Silva. Thanks.",Billing,Billing-7-1
+T0070,"Hi, I lost my phone and can't get the verification code. Thanks.",Account access,Account access-4-3
+T0071,"Hello, I got a login alert that was not me, please secure my account. I have contacted you before about this.",Account access,Account access-5-2
+T0072,"Hi, I never receive the code I need to log in. My name is Nimal Jayasuriya. Thanks.",Account access,Account access-4-1
+T0073,"I never receive the code I need to log in. Sofia Bandara, sofia.bandara71@example.com, +1 202 555 0156 This is urgent.",Account access,Account access-4-1
+T0074,I was charged twice for order 4150. Thanks.,Billing,Billing-0-0
+T0075,"Good morning, The page will not load and shows an error. You can reach me at sofia.silva20@example.com. Can someone look into this?",Technical issue,Technical issue-1-3
+T0076,"Dear support, Does the keyboard come with a warranty? I also have a small question about my last payment. I have contacted you before about this.",General enquiry,General enquiry-3-1
+T0077,My camera loses its connection every few minutes. My name is Kasun Nazeer. Can someone look into this?,Technical issue,Technical issue-3-2
+T0078,"Hello, Can I exchange the smart watch for another model? Also, the bill looked a bit high. Can someone look into this?",General enquiry,General enquiry-6-4
+T0079,"Hi, I typed the wrong password and now my account is blocked. Please help.",Account access,Account access-2-4
+T0080,"Hi, I typed the wrong password and now my account is blocked. My name is Ruwan Brown. Can someone look into this?",Account access,Account access-2-4
+T0081,"Hello, Please help me reset the password for my account. Thanks.",Account access,Account access-0-3
+T0082,"Dear support, My username does not exist any more.",Account access,Account access-7-2
+T0083,"Good morning, Where is your nearest shop? You can reach me at ruwan.perera19@example.com.",General enquiry,General enquiry-1-1
+T0084,"Dear support, I was charged more than the price shown for the camera. By the way, I should update my password soon. Call me on +1 202 555 0139. I have contacted you before about this.",Billing,Billing-3-4
+T0085,"Dear support, Everything hangs when I press the button. You can reach me at kasun.perera86@example.com. This is urgent.",Technical issue,Technical issue-4-3
+T0086,"Dear support, I open the app and it shuts down straight away. You can reach me at meera.silva17@example.com. I have contacted you before about this.",Technical issue,Technical issue-0-4
+T0087,"Hi, When does the Kandy store open? By the way, I should update my password soon. My name is Kasun Fernando. Thanks.",General enquiry,General enquiry-0-4
+T0088,"Hello, Do you have the camera in other colours? Tharindu Jayasuriya, tharindu.jayasuriya86@example.com, +1 202 555 0112 This is urgent.",General enquiry,General enquiry-2-0
+T0089,"Dear support, My card payment was declined. Ruwan Jayasuriya, ruwan.jayasuriya11@example.com, +1 202 555 0193 Please help.",Billing,Billing-5-0
+T0090,What is the difference between the two keyboard models? Call me on +1 202 555 0142. I have contacted you before about this.,General enquiry,General enquiry-4-1
+T0091,"Good morning, Where is my order? It was due on Monday. You can reach me at ayesha.fernando40@example.com. Please help.",Delivery,Delivery-0-3
+T0092,"Dear support, I was charged twice for order 9785. This is urgent.",Billing,Billing-0-0
+T0093,"Good morning, I open the app and it shuts down straight away. By the way, are you open this weekend? Please help.",Technical issue,Technical issue-0-4
+T0094,"Hello, Is the newer camera model better? This is urgent.",General enquiry,General enquiry-4-4
+T0095,"Good morning, Is there a two year warranty on your products? This is urgent.",General enquiry,General enquiry-3-4
+T0096,I asked for a reset link but got no email. You can reach me at ruwan.brown68@example.com. I have contacted you before about this.,Account access,Account access-1-1
+T0097,"Can I return a speaker if I don't like it? By the way, I should update my password soon. Meera Fernando, meera.fernando60@example.com, +1 202 555 0195 Thanks.",General enquiry,General enquiry-6-2
+T0098,"Good morning, My card payment was declined. By the way, I should update my password soon. Call me on +1 202 555 0115. Can someone look into this?",Billing,Billing-5-0
+T0099,"Hello, Are you open on Sunday? My name is Nimal Brown. Thanks.",General enquiry,General enquiry-0-1
+T0100,"Dear support, I see an unknown payment to your company on my bank statement. This is urgent.",Billing,Billing-7-4
+T0101,"Hi, Can I return a smart watch if I don't like it? Thanks.",General enquiry,General enquiry-6-2
+T0102,"Dear support, The headset is dead even after charging it. My name is Fathima Fernando. I have contacted you before about this.",Technical issue,Technical issue-2-2
+T0103,Can I change the delivery address for order 3517? My name is Ruwan Nazeer. Can someone look into this?,Delivery,Delivery-6-0
+T0104,"Dear support, My username does not exist any more. This is urgent.",Account access,Account access-7-2
+T0105,"Hello, Do you have the headset in other colours? I have contacted you before about this.",General enquiry,General enquiry-2-0
+T0106,"I can't find the receipt for the $219.20 I paid. Also, the last parcel came a little late. This is urgent.",Billing,Billing-4-3
+T0107,"Dear support, Payment for order 5873 was rejected by the bank. By the way, are you open this weekend? Call me on +1 202 555 0140.",Billing,Billing-5-3
+T0108,"Hi, My keyboard will not turn on. This is urgent.",Technical issue,Technical issue-2-0
+T0109,"Good morning, Do you offer a student discount? Call me on +1 202 555 0183. Thanks.",General enquiry,General enquiry-5-0
+T0110,"Dear support, It says my account has been disabled. Sofia Nazeer, sofia.nazeer89@example.com, +1 202 555 0186 This is urgent.",Account access,Account access-7-1
+T0111,"Dear support, My account was suspended and I don't know why. By the way, the courier was hard to reach.",Account access,Account access-7-0
+T0112,"Hi, When does the Kandy store open? Call me on +1 202 555 0175. This is urgent.",General enquiry,General enquiry-0-4
+T0113,"Good morning, I ordered two items and only one arrived. My name is Tharindu Kumar. Can someone look into this?",Delivery,Delivery-5-4
+T0114,"Hi, My camera loses its connection every few minutes. This is urgent.",Technical issue,Technical issue-3-2
+T0115,"Who can I speak to about working with your company? Priya Fernando, priya.fernando42@example.com, +1 202 555 0192",General enquiry,General enquiry-7-4
+T0116,"Dear support, Someone else has logged in to my account. Please help.",Account access,Account access-5-0
+T0117,"Dear support, Is there a two year warranty on your products? Please help.",General enquiry,General enquiry-3-4
+T0118,"Hi, I can't install the new version of the app. Priya Bandara, priya.bandara47@example.com, +1 202 555 0149 Can someone look into this?",Technical issue,Technical issue-5-2
+T0119,"Hello, My bank statement shows a duplicate charge of $253.61. Call me on +1 202 555 0158. Can someone look into this?",Billing,Billing-0-3
+T0120,"Hi, There are two payments for the same order on my card.",Billing,Billing-0-1
+T0121,"Good morning, I cancelled my subscription and you still took a payment. By the way, are you open this weekend? Thanks.",Billing,Billing-2-0
+T0122,Is there a store where I can see the headset? This is urgent.,General enquiry,General enquiry-1-2
+T0123,"Dear support, The keyboard I ordered has not been delivered yet. I also have a small question about my last payment. Call me on +1 202 555 0171. Can someone look into this?",Delivery,Delivery-0-4
+T0124,"Dear support, My bank statement shows a duplicate charge of $102.12. My name is Meera Perera. Please help.",Billing,Billing-0-3
+T0125,The software update failed. I have contacted you before about this.,Technical issue,Technical issue-5-0
+T0126,"Good morning, The password reset email never arrives. By the way, are you open this weekend? Daniel Bandara, daniel.bandara79@example.com, +1 202 555 0120 I have contacted you before about this.",Account access,Account access-1-0
+T0127,"Good morning, My account is locked. I also have a small question about my last payment. My name is Nimal Silva. Thanks.",Account access,Account access-2-0
+T0128,"Dear support, My keyboard stopped working and will not switch on. Please help.",Technical issue,Technical issue-2-4
+T0129,"Dear support, You promised a refund but nothing has been paid to my card. Also, the last parcel came a little late. I have contacted you before about this.",Billing,Billing-1-4
+T0130,"Hi, My speaker screen is frozen and does not respond. Thanks.",Technical issue,Technical issue-4-2
+T0131,"Dear support, I see an unknown payment to your company on my bank statement. By the way, are you open this weekend? Sofia Kumar, sofia.kumar75@example.com, +1 202 555 0151 I have contacted you before about this.",Billing,Billing-7-4
+T0132,"Why was my account closed without notice? Priya Fernando, priya.fernando97@example.com, +1 202 555 0196 Thanks.",Account access,Account access-7-4
+T0133,"Hi, Someone else has logged in to my account. My name is Tharindu Perera. Please help.",Account access,Account access-5-0
+T0134,"Dear support, The download fails each time I try to update the headset. My name is Meera Brown. Can someone look into this?",Technical issue,Technical issue-5-4
+T0135,"Dear support, The driver delivered my package to someone else. By the way, your website had an error yesterday. Can someone look into this?",Delivery,Delivery-3-3
+T0136,"Dear support, I need an invoice for order 7843. My name is Sofia Kumar. Can someone look into this?",Billing,Billing-4-0
+T0137,"Dear support, The wrong colour arrived in my delivery. Ruwan Kumar, ruwan.kumar18@example.com, +1 202 555 0173",Delivery,Delivery-4-4
+T0138,"Good morning, My plan was cancelled but I was charged again this month. Also, the app has been a bit slow. Ruwan Silva, ruwan.silva21@example.com, +1 202 555 0100 Can someone look into this?",Billing,Billing-2-1
+T0139,"Hi, The parcel arrived damaged. Also, logging in took me a few tries. You can reach me at ayesha.nazeer5@example.com. This is urgent.",Delivery,Delivery-2-0
+T0140,"Good morning, I can't access the old email linked to my account. Can someone look into this?",Account access,Account access-6-2
+T0141,"Hello, The login code you text me is always rejected. You can reach me at ayesha.nazeer8@example.com. I have contacted you before about this.",Account access,Account access-4-2
+T0142,"Hello, I hear only noise when I use the tablet. Kasun Kumar, kasun.kumar55@example.com, +1 202 555 0126",Technical issue,Technical issue-6-3
+T0143,"Hi, The amount on my invoice does not match what I paid. Call me on +1 202 555 0187. I have contacted you before about this.",Billing,Billing-3-2
+T0144,"Hi, My plan was cancelled but I was charged again this month. My name is Sofia Jayasuriya. I have contacted you before about this.",Billing,Billing-2-1
+T0145,"Dear support, Which tablet do you recommend for a beginner? Also, the last parcel came a little late. This is urgent.",General enquiry,General enquiry-4-0
+T0146,"Hi, The page freezes at checkout and the button does not work. By the way, the courier was hard to reach. My name is Tharindu Rajan. Please help.",Technical issue,Technical issue-4-4
+T0147,"Good morning, Can you correct the tax on my bill?",Billing,Billing-3-3
+T0148,"Hello, My plan was cancelled but I was charged again this month. I have contacted you before about this.",Billing,Billing-2-1
+T0149,"Dear support, I cancelled my subscription and you still took a payment. By the way, I should update my password soon. This is urgent.",Billing,Billing-2-0
+T0150,"Hello, Everything hangs when I press the button. Thanks.",Technical issue,Technical issue-4-3
+T0151,"Good morning, The battery is empty after a few minutes of use. By the way, I should update my password soon.",Technical issue,Technical issue-7-4
+T0152,"Dear support, What is this fee on my card statement? By the way, the courier was hard to reach. You can reach me at daniel.fernando14@example.com. Thanks.",Billing,Billing-7-1
+T0153,"Hi, I can't install the new version of the app. Can someone look into this?",Technical issue,Technical issue-5-2
+T0154,"Dear support, Nobody came on the delivery day. My name is Daniel Rajan. Thanks.",Delivery,Delivery-7-1
+T0155,"Hi, I need to change the email address I use to log in.",Account access,Account access-6-0
+T0156,"Hello, The box was crushed when the courier delivered it. You can reach me at priya.silva50@example.com. Thanks.",Delivery,Delivery-2-1
+T0157,"Dear support, The discount code did not reduce the price. By the way, are you open this weekend? Thanks.",Billing,Billing-6-0
+T0158,"Dear support, My username does not exist any more. Please help.",Account access,Account access-7-2
+T0159,Will the headset be back in stock soon? This is urgent.,General enquiry,General enquiry-2-2
+T0160,"Hi, I was charged twice for order 7912. Also, the app has been a bit slow.",Billing,Billing-0-0
+T0161,"Hello, I see an unknown payment to your company on my bank statement. Can someone look into this?",Billing,Billing-7-4
+T0162,"The sound stopped working after the update. Also, logging in took me a few tries. Please help.",Technical issue,Technical issue-6-1
+T0163,"Hi, I need a new password because I can't remember mine. By the way, the courier was hard to reach. Please help.",Account access,Account access-0-2
+T0164,"Hi, Where is my order? It was due on Monday. Thanks.",Delivery,Delivery-0-3
+T0165,"Hi, Your app closes by itself every few minutes. Can someone look into this?",Technical issue,Technical issue-0-1
+T0166,"Hi, The page freezes at checkout and the button does not work. Also, the last parcel came a little late. My name is Kasun Perera.",Technical issue,Technical issue-4-4
+T0167,There is an extra charge on my bill that nobody explained. My name is Ayesha Jayasuriya. Thanks.,Billing,Billing-7-2
+T0168,"Do you have a store in Colombo? Also, the app has been a bit slow. You can reach me at nimal.perera74@example.com. Please help.",General enquiry,General enquiry-1-0
+T0169,"Dear support, Please help me reset the password for my account. Please help.",Account access,Account access-0-3
+T0170,"Good morning, Payment for order 4110 was rejected by the bank. Nimal Silva, nimal.silva51@example.com, +1 202 555 0164 Thanks.",Billing,Billing-5-3
+T0171,"Dear support, When does the Kandy store open? Meera Lopez, meera.lopez66@example.com, +1 202 555 0125 Thanks.",General enquiry,General enquiry-0-4
+T0172,"Good morning, Which speaker is best for travel? This is urgent.",General enquiry,General enquiry-4-2
+T0173,Can I buy a longer warranty for the tablet?,General enquiry,General enquiry-3-3
+T0174,"Dear support, Stop charging my card, I cancelled last month. You can reach me at meera.silva4@example.com.",Billing,Billing-2-3
+T0175,"Hi, You promised a refund but nothing has been paid to my card. Can someone look into this?",Billing,Billing-1-4
+T0176,"Good morning, When does the Kandy store open? My name is Priya Rajan. Can someone look into this?",General enquiry,General enquiry-0-4
+T0177,I was charged more than the price shown for the smart watch. You can reach me at fathima.nazeer1@example.com. I have contacted you before about this.,Billing,Billing-3-4
+T0178,"Hi, I paid once but was billed twice. Thanks.",Billing,Billing-0-4
+T0179,"Hi, You promised a refund but nothing has been paid to my card. By the way, I should update my password soon. I have contacted you before about this.",Billing,Billing-1-4
+T0180,"Hello, Is the smart watch available in black? This is urgent.",General enquiry,General enquiry-2-1
+T0181,"The speaker I ordered has not been delivered yet. Also, the app has been a bit slow. Kasun Rajan, kasun.rajan69@example.com, +1 202 555 0154 Please help.",Delivery,Delivery-0-4
+T0182,"Hi, I tried two cards and both payments failed. Call me on +1 202 555 0197. I have contacted you before about this.",Billing,Billing-5-4
+T0183,"Good morning, Do you sell gift cards? Can someone look into this?",General enquiry,General enquiry-7-0
+T0184,I forgot my password. My name is Fathima Silva. I have contacted you before about this.,Account access,Account access-0-0
+T0185,"Good morning, The battery on my speaker drains in an hour. By the way, are you open this weekend? Call me on +1 202 555 0130. This is urgent.",Technical issue,Technical issue-7-0
+T0186,"Good morning, The password reset email never arrives. Also, the app has been a bit slow. Tharindu Perera, tharindu.perera59@example.com, +1 202 555 0163 I have contacted you before about this.",Account access,Account access-1-0
+T0187,Please send me a receipt for my payment. Please help.,Billing,Billing-4-1
+T0188,"Hi, The password reset email never arrives.",Account access,Account access-1-0
+T0189,"Dear support, My smart watch was broken when the package arrived. Call me on +1 202 555 0173. I have contacted you before about this.",Delivery,Delivery-2-2
+T0190,"Dear support, My profile has disappeared and I can't sign in.",Account access,Account access-7-3
+T0191,"Dear support, I hear only noise when I use the tablet. This is urgent.",Technical issue,Technical issue-6-3
+T0192,"Good morning, I never receive the code I need to log in. Please help.",Account access,Account access-4-1
+T0193,"Hello, You did not take the discount off my payment. My name is Priya Jayasuriya. Can someone look into this?",Billing,Billing-6-4
+T0194,I get an error message on every page of your site. Thanks.,Technical issue,Technical issue-1-1
+T0195,"Hello, Please unlock my account. By the way, are you open this weekend? Thanks.",Account access,Account access-2-1
+T0196,"Good morning, The update stops at 90 percent with an error. Also, the bill looked a bit high. Call me on +1 202 555 0184.",Technical issue,Technical issue-5-1
+T0197,"Hi, There are two payments for the same order on my card. My name is Ruwan Rajan. Thanks.",Billing,Billing-0-1
+T0198,"Good morning, The password reset email never arrives. Call me on +1 202 555 0138. Please help.",Account access,Account access-1-0
+T0199,"Hi, The driver left my parcel in the rain and the box is damaged.",Delivery,Delivery-2-4
+T0200,"Dear support, I forgot my password. Kasun Kumar, kasun.kumar72@example.com, +1 202 555 0125 Can someone look into this?",Account access,Account access-0-0
+T0201,"Hi, Do you have any offers on the keyboard? By the way, I should update my password soon. Call me on +1 202 555 0101. Please help.",General enquiry,General enquiry-5-1
+T0202,"Dear support, There is no sound from my speaker. My name is Priya Nazeer.",Technical issue,Technical issue-6-0
+T0203,"Good morning, The refund for order 4680 has not reached my bank. Also, do you have any new products? Sofia Rajan, sofia.rajan92@example.com, +1 202 555 0189 Can someone look into this?",Billing,Billing-1-2
+T0204,"Hi, I can't find the receipt for the $72.76 I paid. By the way, I should update my password soon. Call me on +1 202 555 0178.",Billing,Billing-4-3
+T0205,Only half of order 3042 was delivered.,Delivery,Delivery-5-1
+T0206,Are you hiring at the moment? You can reach me at fathima.brown63@example.com. I have contacted you before about this.,General enquiry,General enquiry-7-1
+T0207,"Dear support, My card payment was declined. My name is Tharindu Rajan. This is urgent.",Billing,Billing-5-0
+T0208,"The update stops at 90 percent with an error. Also, the bill looked a bit high. Can someone look into this?",Technical issue,Technical issue-5-1
+T0209,My bank statement shows a duplicate charge of $30.83. Thanks.,Billing,Billing-0-3
+T0210,"Do you sell gift cards? Also, the last parcel came a little late. My name is Ruwan Kumar. Thanks.",General enquiry,General enquiry-7-0
+T0211,My tablet stopped working and will not switch on. I have contacted you before about this.,Technical issue,Technical issue-2-4
+T0212,Can I get a VAT invoice for the camera?,Billing,Billing-4-2
+T0213,"Dear support, I think my account was hacked. I also have a small question about my last payment. This is urgent.",Account access,Account access-5-1
+T0214,"Dear support, Videos in the app play without sound. Can someone look into this?",Technical issue,Technical issue-6-4
+T0215,"Hello, I can't pair the smart watch with my phone over bluetooth. Can someone look into this?",Technical issue,Technical issue-3-3
+T0216,What is this fee on my card statement? Can someone look into this?,Billing,Billing-7-1
+T0217,My account still uses my old email and I can't sign in. I have contacted you before about this.,Account access,Account access-6-4
+T0218,My voucher was accepted but I was charged the full amount. Please help.,Billing,Billing-6-2
+T0219,"Hi, The promotion was not applied to my bill. By the way, I should update my password soon. My name is Daniel Kumar.",Billing,Billing-6-3
+T0220,"Hi, It says my account is locked for security reasons. I have contacted you before about this.",Account access,Account access-2-3
+T0221,"Good morning, Stop charging my card, I cancelled last month. My name is Meera Jayasuriya. Can someone look into this?",Billing,Billing-2-3
+T0222,"Dear support, Do you offer a student discount? Also, the app has been a bit slow. You can reach me at nimal.nazeer10@example.com. I have contacted you before about this.",General enquiry,General enquiry-5-0
+T0223,"Hi, I can't log in even though my password is correct. This is urgent.",Account access,Account access-3-0
+T0224,"How many days do I have to return a speaker? By the way, the courier was hard to reach. Call me on +1 202 555 0154.",General enquiry,General enquiry-6-1
+T0225,"Hello, My order 9527 has not arrived. Call me on +1 202 555 0103. Thanks.",Delivery,Delivery-0-0
+T0226,"Dear support, The app crashes when I open it. I have contacted you before about this.",Technical issue,Technical issue-0-0
+T0227,"Hi, The password reset link says it has expired. I have contacted you before about this.",Account access,Account access-1-2
+T0228,"Hello, My username does not exist any more. Thanks.",Account access,Account access-7-2
+T0229,"Good morning, The parcel arrived damaged. You can reach me at ruwan.fernando51@example.com.",Delivery,Delivery-2-0
+T0230,"Hello, Do you sell gift cards?",General enquiry,General enquiry-7-0
+T0231,"Good morning, My account still uses my old email and I can't sign in. You can reach me at ayesha.rajan37@example.com.",Account access,Account access-6-4
+T0232,Can the courier deliver on another day? You can reach me at fathima.perera20@example.com. Can someone look into this?,Delivery,Delivery-7-3
+T0233,"Good morning, The audio on the keyboard is broken. Thanks.",Technical issue,Technical issue-6-2
+T0234,"I can't log in even though my password is correct. By the way, the courier was hard to reach. Can someone look into this?",Account access,Account access-3-0
+T0235,"Hi, Can you correct the tax on my bill? Call me on +1 202 555 0193. Can someone look into this?",Billing,Billing-3-3
+T0236,"Good morning, The headset battery does not charge any more. I also have a small question about my last payment. Daniel Jayasuriya, daniel.jayasuriya64@example.com, +1 202 555 0147",Technical issue,Technical issue-7-1
+T0237,"Hello, Why am I billed for a subscription I ended? This is urgent.",Billing,Billing-2-2
+T0238,"Hello, Somebody changed the password on my account. Also, the bill looked a bit high. This is urgent.",Account access,Account access-5-4
+T0239,"Dear support, Are you open on Sunday? Also, the bill looked a bit high.",General enquiry,General enquiry-0-1
+T0240,Videos in the app play without sound. Can someone look into this?,Technical issue,Technical issue-6-4
+T0241,"Hello, Only half of order 2534 was delivered. Can someone look into this?",Delivery,Delivery-5-1
+T0242,"Good morning, Something is missing from the box I received. You can reach me at ruwan.lopez24@example.com. Thanks.",Delivery,Delivery-5-3
+T0243,"Good morning, I open the app and it shuts down straight away. Please help.",Technical issue,Technical issue-0-4
+T0244,"Dear support, I get an error message on every page of your site. I also have a small question about my last payment.",Technical issue,Technical issue-1-1
+T0245,"Good morning, There is no tracking update for my package. I have contacted you before about this.",Delivery,Delivery-1-4
+T0246,"Hello, Do you have a store in Colombo? Also, the last parcel came a little late. Call me on +1 202 555 0145. Please help.",General enquiry,General enquiry-1-0
+T0247,"Hi, My voucher was accepted but I was charged the full amount. Also, do you have any new products? My name is Tharindu Nazeer. This is urgent.",Billing,Billing-6-2
+T0248,"Dear support, What time does the store close?",General enquiry,General enquiry-0-2
+T0249,"Good morning, The smart watch will not connect to my wifi. I have contacted you before about this.",Technical issue,Technical issue-3-1
+T0250,The box was crushed when the courier delivered it. Thanks.,Delivery,Delivery-2-1
+T0251,"Dear support, Do you offer a student discount? I have contacted you before about this.",General enquiry,General enquiry-5-0
+T0252,The delivery is 12 days late. I have contacted you before about this.,Delivery,Delivery-0-2
+T0253,"Good morning, My company needs a copy of the bill for order 4533. My name is Tharindu Rajan. Thanks.",Billing,Billing-4-4
+T0254,"Hi, The tracking number does not work. Thanks.",Delivery,Delivery-1-1
+T0255,"Dear support, I can't log in even though my password is correct. Also, the bill looked a bit high. Ayesha Bandara, ayesha.bandara83@example.com, +1 202 555 0139 I have contacted you before about this.",Account access,Account access-3-0
+T0256,"Hi, It says my account has been disabled. Thanks.",Account access,Account access-7-1
+T0257,My camera loses its connection every few minutes. Can someone look into this?,Technical issue,Technical issue-3-2
+T0258,"Hi, Tracking says my parcel is still in the warehouse. By the way, are you open this weekend? I have contacted you before about this.",Delivery,Delivery-1-2
+T0259,"Hi, The app crashes when I open it.",Technical issue,Technical issue-0-0
+T0260,"Hi, Pressing the power button on my keyboard does nothing. You can reach me at meera.fernando22@example.com. Thanks.",Technical issue,Technical issue-2-3
+T0261,"Hello, Everything hangs when I press the button. My name is Ruwan Perera. I have contacted you before about this.",Technical issue,Technical issue-4-3
+T0262,"Hi, The password reset email never arrives. You can reach me at ayesha.lopez77@example.com. I have contacted you before about this.",Account access,Account access-1-0
+T0263,"Hi, Where is my order? It was due on Monday. Also, do you have any new products? My name is Fathima Kumar. Can someone look into this?",Delivery,Delivery-0-3
+T0264,"Good morning, How do I reset my password? Also, the last parcel came a little late. Please help.",Account access,Account access-0-1
+T0265,"Hello, My headset has not worked properly since the last update. My name is Sofia Fernando. Thanks.",Technical issue,Technical issue-5-3
+T0266,"Good morning, I need an invoice for order 5742. Call me on +1 202 555 0129. Please help.",Billing,Billing-4-0
+T0267,"Hi, My account was suspended and I don't know why. You can reach me at daniel.silva3@example.com. Can someone look into this?",Account access,Account access-7-0
+T0268,"I paid full price although I had a discount code. Kasun Perera, kasun.perera71@example.com, +1 202 555 0120",Billing,Billing-6-1
+T0269,"Dear support, Signing in takes me back to the login page. Daniel Fernando, daniel.fernando28@example.com, +1 202 555 0178 Thanks.",Account access,Account access-3-3
+T0270,Nobody came on the delivery day. Please help.,Delivery,Delivery-7-1
+T0271,"Good morning, The download fails each time I try to update the camera. Call me on +1 202 555 0126. Can someone look into this?",Technical issue,Technical issue-5-4
+T0272,"Hi, You promised a refund but nothing has been paid to my card. By the way, I should update my password soon. I have contacted you before about this.",Billing,Billing-1-4
+T0273,Somebody changed the password on my account. Thanks.,Account access,Account access-5-4
+T0274,"Good morning, The driver left my parcel in the rain and the box is damaged. I also have a small question about my last payment.",Delivery,Delivery-2-4
+T0275,Can I exchange the smart watch for another model? Thanks.,General enquiry,General enquiry-6-4
+T0276,"Hello, I was locked out after too many login attempts. Also, the app has been a bit slow. Ayesha Fernando, ayesha.fernando77@example.com, +1 202 555 0119 Can someone look into this?",Account access,Account access-2-2
+T0277,The verification code is not sent to my phone. Can someone look into this?,Account access,Account access-4-0
+T0278,"Dear support, The password reset link says it has expired. Call me on +1 202 555 0173. This is urgent.",Account access,Account access-1-2
+T0279,"Good morning, Please change the phone number for my account login. This is urgent.",Account access,Account access-6-3
+T0280,When will I get my money back for the tablet I returned? My name is Daniel Fernando. Can someone look into this?,Billing,Billing-1-3
+T0281,"Hi, I need to change the email address I use to log in. Also, the last parcel came a little late. My name is Fathima Jayasuriya.",Account access,Account access-6-0
+T0282,"Please help me reset the password for my account. Also, do you have any new products? I have contacted you before about this.",Account access,Account access-0-3
+T0283,I asked for a reset link but got no email. Can someone look into this?,Account access,Account access-1-1
+T0284,"The battery on my camera drains in an hour. Meera Kumar, meera.kumar70@example.com, +1 202 555 0134 Thanks.",Technical issue,Technical issue-7-0
+T0285,"Hello, Can you recommend a speaker for my daughter?",General enquiry,General enquiry-4-3
+T0286,"Good morning, My account is locked. Also, do you have any new products? Can someone look into this?",Account access,Account access-2-0
+T0287,"The page freezes at checkout and the button does not work. By the way, the courier was hard to reach. Call me on +1 202 555 0105. Can someone look into this?",Technical issue,Technical issue-4-4
+T0288,Is the speaker still available? You can reach me at kasun.brown90@example.com. Please help.,General enquiry,General enquiry-2-3
+T0289,"Hi, The tracking number does not work. My name is Ayesha Lopez.",Delivery,Delivery-1-1
+T0290,"Hi, My bank statement shows a duplicate charge of $174.09. Ruwan Fernando, ruwan.fernando93@example.com, +1 202 555 0173 Thanks.",Billing,Billing-0-3
+T0291,The app freezes and I have to restart my phone. Thanks.,Technical issue,Technical issue-4-1
+T0292,"Hello, The package was open and wet on arrival. Also, the bill looked a bit high. You can reach me at ayesha.bandara95@example.com. Please help.",Delivery,Delivery-2-3
+T0293,"Hi, The tracking page has not changed for 13 days. By the way, are you open this weekend? You can reach me at nimal.silva60@example.com. Can someone look into this?",Delivery,Delivery-1-0
+T0294,Is there a store where I can see the tablet? You can reach me at sofia.brown36@example.com. Please help.,General enquiry,General enquiry-1-2
+T0295,"Hi, Who can I speak to about working with your company? Call me on +1 202 555 0141. I have contacted you before about this.",General enquiry,General enquiry-7-4
+T0296,"Hi, There is an extra charge on my bill that nobody explained. By the way, your website had an error yesterday. I have contacted you before about this.",Billing,Billing-7-2
+T0297,"Hi, My headset loses its connection every few minutes. Call me on +1 202 555 0125. Can someone look into this?",Technical issue,Technical issue-3-2
+T0298,"Good morning, The smart watch I ordered has not been delivered yet. My name is Kasun Perera. Please help.",Delivery,Delivery-0-4
+T0299,"Dear support, Something is missing from the box I received. Also, the app has been a bit slow. Call me on +1 202 555 0153. Please help.",Delivery,Delivery-5-3
+T0300,"Dear support, Will the keyboard be back in stock soon? Also, logging in took me a few tries. Call me on +1 202 555 0169. Please help.",General enquiry,General enquiry-2-2
+T0301,"Good morning, Can businesses place bulk orders with you?",General enquiry,General enquiry-7-2
+T0302,"Hi, The login page rejects my username and password. Can someone look into this?",Account access,Account access-3-1
+T0303,Can you correct the tax on my bill? This is urgent.,Billing,Billing-3-3
+T0304,"Hi, The smart watch battery does not charge any more. Call me on +1 202 555 0124. Can someone look into this?",Technical issue,Technical issue-7-1
+T0305,What time does the store close? You can reach me at kasun.nazeer32@example.com.,General enquiry,General enquiry-0-2
+T0306,"Good morning, My camera loses its connection every few minutes. I also have a small question about my last payment. Call me on +1 202 555 0123.",Technical issue,Technical issue-3-2
+T0307,"Good morning, My parcel was delivered to the wrong house. By the way, I should update my password soon. Daniel Brown, daniel.brown96@example.com, +1 202 555 0147 Can someone look into this?",Delivery,Delivery-3-2
+T0308,"Hello, A payment of $84.09 went out after I cancelled my plan.",Billing,Billing-2-4
+T0309,"Hello, Something is missing from the box I received. You can reach me at ayesha.silva3@example.com. This is urgent.",Delivery,Delivery-5-3
+T0310,"Is the headset available in black? Also, the bill looked a bit high. You can reach me at meera.nazeer98@example.com. Please help.",General enquiry,General enquiry-2-1
+T0311,"Dear support, What does the warranty cover? Call me on +1 202 555 0133. This is urgent.",General enquiry,General enquiry-3-2
+T0312,"Hi, I have lost my password and can't log in. My name is Kasun Brown.",Account access,Account access-0-4
+T0313,"Hello, My smart watch has not worked properly since the last update. I have contacted you before about this.",Technical issue,Technical issue-5-3
+T0314,"Good morning, The payment failed but the money left my bank. This is urgent.",Billing,Billing-5-1
+T0315,"Dear support, My voucher was accepted but I was charged the full amount.",Billing,Billing-6-2
+T0316,"My credit card is refused every time I try to pay. Ruwan Jayasuriya, ruwan.jayasuriya83@example.com, +1 202 555 0138 Thanks.",Billing,Billing-5-2
+T0317,I was charged twice for order 7873. You can reach me at kasun.brown44@example.com. Thanks.,Billing,Billing-0-0
+T0318,"Hi, There are two payments for the same order on my card. Also, the last parcel came a little late.",Billing,Billing-0-1
+T0319,"Hello, The website shows error 500. Priya Fernando, priya.fernando53@example.com, +1 202 555 0178 Thanks.",Technical issue,Technical issue-1-0
+T0320,"Dear support, My speaker was broken when the package arrived. Call me on +1 202 555 0168.",Delivery,Delivery-2-2
+T0321,"Good morning, A payment of $127.73 went out after I cancelled my plan. Fathima Kumar, fathima.kumar91@example.com, +1 202 555 0148",Billing,Billing-2-4
+T0322,"Hello, One item is missing from my parcel. My name is Kasun Nazeer. I have contacted you before about this.",Delivery,Delivery-5-0
+T0323,"Dear support, I paid full price although I had a discount code.",Billing,Billing-6-1
+T0324,"Hi, Can I visit a shop to try the camera? This is urgent.",General enquiry,General enquiry-1-3
+T0325,Are you hiring at the moment? My name is Fathima Bandara. Please help.,General enquiry,General enquiry-7-1
+T0326,"Good morning, Please refund the $180.26 you took last week. This is urgent.",Billing,Billing-1-0
+T0327,"Hi, Do you have the keyboard in other colours? Can someone look into this?",General enquiry,General enquiry-2-0
+T0328,"Good morning, There are two payments for the same order on my card. You can reach me at nimal.silva20@example.com.",Billing,Billing-0-1
+T0329,"Hi, Can the courier deliver on another day? By the way, are you open this weekend? Kasun Brown, kasun.brown46@example.com, +1 202 555 0188 Please help.",Delivery,Delivery-7-3
+T0330,"Dear support, I open the app and it shuts down straight away. Kasun Kumar, kasun.kumar10@example.com, +1 202 555 0129 Please help.",Technical issue,Technical issue-0-4
+T0331,"Dear support, Order 8002 is marked as delivered but it is not here. Thanks.",Delivery,Delivery-3-1
+T0332,"Hi, The courier says my order was delivered but I have nothing. Also, do you have any new products? Please help.",Delivery,Delivery-3-0
+T0333,Is your shop open during the holidays? I have contacted you before about this.,General enquiry,General enquiry-0-3
+T0334,Can I change the delivery address for order 9412? Can someone look into this?,Delivery,Delivery-6-0
+T0335,"Dear support, Is there a store where I can see the headset? Also, logging in took me a few tries. My name is Tharindu Perera. Please help.",General enquiry,General enquiry-1-2
+T0336,Can I change the delivery address for order 5448? Please help.,Delivery,Delivery-6-0
+T0337,"Dear support, Do you accept returns in the store? Call me on +1 202 555 0187. I have contacted you before about this.",General enquiry,General enquiry-6-3
+T0338,"Dear support, Is there a discount for buying more than one camera? My name is Daniel Jayasuriya. Can someone look into this?",General enquiry,General enquiry-5-3
+T0339,"Hi, What is the address of your store? My name is Kasun Jayasuriya. Can someone look into this?",General enquiry,General enquiry-1-4
+T0340,"Dear support, You did not take the discount off my payment. Call me on +1 202 555 0176. Thanks.",Billing,Billing-6-4
+T0341,I need a new password because I can't remember mine.,Account access,Account access-0-2
+T0342,"Hello, What time does the store close? I have contacted you before about this.",General enquiry,General enquiry-0-2
+T0343,"Dear support, The refund for order 4585 has not reached my bank. Also, logging in took me a few tries. Call me on +1 202 555 0176. Can someone look into this?",Billing,Billing-1-2
+T0344,The order is going to my old address. Can someone look into this?,Delivery,Delivery-6-2
+T0345,"Dear support, The parcel arrived damaged. My name is Kasun Kumar. This is urgent.",Delivery,Delivery-2-0
+T0346,"Hi, It says my account has been disabled. Also, the app has been a bit slow. My name is Meera Fernando. Please help.",Account access,Account access-7-1
+T0347,"Hello, I can't access the old email linked to my account. You can reach me at sofia.brown77@example.com. Please help.",Account access,Account access-6-2
+T0348,"Good morning, The download fails each time I try to update the camera. Can someone look into this?",Technical issue,Technical issue-5-4
+T0349,"Dear support, The payment failed but the money left my bank. Also, do you have any new products? This is urgent.",Billing,Billing-5-1
+T0350,"Dear support, I ordered a speaker and the package has something else. My name is Nimal Silva. Can someone look into this?",Delivery,Delivery-4-3
+T0351,"Dear support, The invoice total is wrong. Can someone look into this?",Billing,Billing-3-0
+T0352,"I tried two cards and both payments failed. Fathima Fernando, fathima.fernando26@example.com, +1 202 555 0177 I have contacted you before about this.",Billing,Billing-5-4
+T0353,"Dear support, My plan was cancelled but I was charged again this month. Can someone look into this?",Billing,Billing-2-1
+T0354,The app crashes when I open it. I have contacted you before about this.,Technical issue,Technical issue-0-0
+T0355,My voucher was accepted but I was charged the full amount. This is urgent.,Billing,Billing-6-2
+T0356,"Dear support, The driver delivered my package to someone else. Also, do you have any new products? Please help.",Delivery,Delivery-3-3
+T0357,Is the newer smart watch model better? Thanks.,General enquiry,General enquiry-4-4
+T0358,"Dear support, Tracking says delivered but I never received the parcel. Thanks.",Delivery,Delivery-3-4
+T0359,"Dear support, The page will not load and shows an error. My name is Tharindu Kumar. Thanks.",Technical issue,Technical issue-1-3
+T0360,"Hi, Do you have any offers on the keyboard? Also, the app has been a bit slow. My name is Ayesha Perera. This is urgent.",General enquiry,General enquiry-5-1
+T0361,"Good morning, Signing in takes me back to the login page. Call me on +1 202 555 0121. Thanks.",Account access,Account access-3-3
+T0362,"Dear support, The refund for order 4997 has not reached my bank. Please help.",Billing,Billing-1-2
+T0363,"Good morning, The software update failed. Also, do you have any new products? You can reach me at fathima.rajan53@example.com. Thanks.",Technical issue,Technical issue-5-0
+T0364,"Hello, Everything hangs when I press the button. I have contacted you before about this.",Technical issue,Technical issue-4-3
+T0365,"Dear support, The mobile app keeps crashing on the settings page. Can someone look into this?",Technical issue,Technical issue-0-2
+T0366,"Hi, Which camera is best for travel? My name is Sofia Jayasuriya. This is urgent.",General enquiry,General enquiry-4-2
+T0367,"Good morning, What time does the store close? I also have a small question about my last payment. My name is Sofia Nazeer. Can someone look into this?",General enquiry,General enquiry-0-2
+T0368,"Good morning, My account is locked. Please help.",Account access,Account access-2-0
+T0369,"Hello, I think my account was hacked. Please help.",Account access,Account access-5-1
+T0370,Do you have a store in Colombo? Call me on +1 202 555 0134. Please help.,General enquiry,General enquiry-1-0
+T0371,"Hi, How many days do I have to return a smart watch? Call me on +1 202 555 0135. Can someone look into this?",General enquiry,General enquiry-6-1
+T0372,"Good morning, My bill says $217.22 but I agreed to a lower price. This is urgent.",Billing,Billing-3-1
+T0373,"Hello, Stop charging my card, I cancelled last month. By the way, your website had an error yesterday.",Billing,Billing-2-3
+T0374,"What is the address of your store? Ayesha Rajan, ayesha.rajan27@example.com, +1 202 555 0113 Please help.",General enquiry,General enquiry-1-4
+T0375,"Dear support, I have lost my password and can't log in.",Account access,Account access-0-4
+T0376,"Hello, I typed the wrong password and now my account is blocked. My name is Sofia Rajan.",Account access,Account access-2-4
+T0377,"Good morning, What is the difference between the two speaker models? This is urgent.",General enquiry,General enquiry-4-1
+T0378,"Hello, Do you have more of the headset in stock? My name is Sofia Brown. This is urgent.",General enquiry,General enquiry-2-4
+T0379,"Hello, I am still waiting for my refund of $86.89. Thanks.",Billing,Billing-1-1
+T0380,"I cancelled my subscription and you still took a payment. By the way, I should update my password soon. This is urgent.",Billing,Billing-2-0
+T0381,"Hi, The page freezes at checkout and the button does not work. Call me on +1 202 555 0146. Thanks.",Technical issue,Technical issue-4-4
+T0382,"Good morning, The discount code did not reduce the price. Tharindu Jayasuriya, tharindu.jayasuriya91@example.com, +1 202 555 0126 This is urgent.",Billing,Billing-6-0
+T0383,"Dear support, The screen freezes when I upload a photo. Also, the last parcel came a little late.",Technical issue,Technical issue-4-0
+T0384,Charging the headset does not work. My name is Ayesha Jayasuriya. Please help.,Technical issue,Technical issue-7-3
+T0385,"Hello, When is your next sale? By the way, your website had an error yesterday. Call me on +1 202 555 0122. This is urgent.",General enquiry,General enquiry-5-2
+T0386,"Good morning, I was charged twice for order 2674. Please help.",Billing,Billing-0-0
+T0387,"Hello, What does the warranty cover?",General enquiry,General enquiry-3-2
+T0388,"Do you have the camera in other colours? Fathima Fernando, fathima.fernando60@example.com, +1 202 555 0192 This is urgent.",General enquiry,General enquiry-2-0
+T0389,"Dear support, My account is locked. I have contacted you before about this.",Account access,Account access-2-0
+T0390,"Hi, The battery is empty after a few minutes of use. Call me on +1 202 555 0188. I have contacted you before about this.",Technical issue,Technical issue-7-4
+T0391,"Hi, Why am I billed for a subscription I ended? You can reach me at ayesha.bandara29@example.com. This is urgent.",Billing,Billing-2-2
+T0392,"Dear support, Can I visit a shop to try the keyboard? By the way, the courier was hard to reach. Thanks.",General enquiry,General enquiry-1-3
+T0393,"Hi, Do you have any offers on the camera? You can reach me at ruwan.rajan49@example.com.",General enquiry,General enquiry-5-1
+T0394,"Dear support, I can't log in even though my password is correct. Can someone look into this?",Account access,Account access-3-0
+T0395,"I was charged more than the price shown for the smart watch. By the way, your website had an error yesterday. Daniel Kumar, daniel.kumar78@example.com, +1 202 555 0156 This is urgent.",Billing,Billing-3-4
+T0396,"Good morning, There is no tracking update for my package. I have contacted you before about this.",Delivery,Delivery-1-4
+T0397,"Hello, Why was my account closed without notice? My name is Nimal Kumar.",Account access,Account access-7-4
+T0398,"Hi, It says my account is locked for security reasons. This is urgent.",Account access,Account access-2-3
+T0399,"Hello, It says my login details are wrong but they are right. You can reach me at meera.silva1@example.com. Please help.",Account access,Account access-3-2
+T0400,"Hello, Is the smart watch available in black?",General enquiry,General enquiry-2-1
+T0401,"Good morning, The courier missed the delivery slot. You can reach me at ayesha.bandara49@example.com. Can someone look into this?",Delivery,Delivery-7-0
+T0402,"Good morning, Somebody changed the password on my account. By the way, are you open this weekend?",Account access,Account access-5-4
+T0403,"Dear support, The camera will not connect to my wifi. This is urgent.",Technical issue,Technical issue-3-1
+T0404,"Hi, When is your next sale? By the way, your website had an error yesterday. You can reach me at meera.perera36@example.com.",General enquiry,General enquiry-5-2
+T0405,"Dear support, The package arrived without the headset. Ruwan Silva, ruwan.silva38@example.com, +1 202 555 0138 This is urgent.",Delivery,Delivery-5-2
+T0406,"The battery is empty after a few minutes of use. Daniel Silva, daniel.silva22@example.com, +1 202 555 0123 I have contacted you before about this.",Technical issue,Technical issue-7-4
+T0407,"Hello, The courier says my order was delivered but I have nothing. Please help.",Delivery,Delivery-3-0
+T0408,The login page rejects my username and password. I also have a small question about my last payment. I have contacted you before about this.,Account access,Account access-3-1
+T0409,How do I reset my password? I also have a small question about my last payment. This is urgent.,Account access,Account access-0-1
+T0410,"Dear support, I asked for a reset link but got no email. By the way, your website had an error yesterday. Call me on +1 202 555 0164. Please help.",Account access,Account access-1-1
+T0411,"Good morning, The camera does not start any more. This is urgent.",Technical issue,Technical issue-2-1
+T0412,Somebody changed the password on my account. This is urgent.,Account access,Account access-5-4
+T0413,"Dear support, Only half of order 9754 was delivered. I have contacted you before about this.",Delivery,Delivery-5-1
+T0414,"How many days do I have to return a speaker? Also, logging in took me a few tries. My name is Ayesha Brown. This is urgent.",General enquiry,General enquiry-6-1
+T0415,"Dear support, The courier says my order was delivered but I have nothing. You can reach me at nimal.rajan88@example.com. I have contacted you before about this.",Delivery,Delivery-3-0
+T0416,The page will not load and shows an error. Can someone look into this?,Technical issue,Technical issue-1-3
+T0417,"Dear support, Do you offer a student discount? Daniel Brown, daniel.brown50@example.com, +1 202 555 0190 This is urgent.",General enquiry,General enquiry-5-0
+T0418,The battery on my camera drains in an hour. You can reach me at ruwan.jayasuriya45@example.com. Please help.,Technical issue,Technical issue-7-0
+T0419,"Hello, The audio on the smart watch is broken. By the way, I should update my password soon. Ayesha Silva, ayesha.silva11@example.com, +1 202 555 0186 I have contacted you before about this.",Technical issue,Technical issue-6-2
+T0420,"Hello, The discount code did not reduce the price. By the way, are you open this weekend? Daniel Rajan, daniel.rajan53@example.com, +1 202 555 0164",Billing,Billing-6-0
+T0421,"Good morning, My account still uses my old email and I can't sign in. Call me on +1 202 555 0106. This is urgent.",Account access,Account access-6-4
+T0422,"Hello, Do you have more of the headset in stock? Please help.",General enquiry,General enquiry-2-4
+T0423,"Dear support, Why am I billed for a subscription I ended? My name is Ruwan Kumar. Can someone look into this?",Billing,Billing-2-2
+T0424,"Dear support, What does the warranty cover? Thanks.",General enquiry,General enquiry-3-2
+T0425,Two-factor authentication does not accept my code. Please help.,Account access,Account access-4-4
+T0426,"I tried two cards and both payments failed. By the way, the courier was hard to reach. I have contacted you before about this.",Billing,Billing-5-4
+T0427,"Dear support, What is your returns policy? I also have a small question about my last payment. This is urgent.",General enquiry,General enquiry-6-0
+T0428,I ordered a headset and the package has something else. Please help.,Delivery,Delivery-4-3
+T0429,"Hi, Can I buy a longer warranty for the camera? My name is Meera Fernando. Thanks.",General enquiry,General enquiry-3-3
+T0430,"Dear support, Can I visit a shop to try the tablet? My name is Sofia Bandara. Can someone look into this?",General enquiry,General enquiry-1-3
+T0431,Is the tablet still available? Please help.,General enquiry,General enquiry-2-3
+T0432,"Good morning, My profile has disappeared and I can't sign in. You can reach me at meera.fernando23@example.com. I have contacted you before about this.",Account access,Account access-7-3
+T0433,"Hello, A payment of $23.16 went out after I cancelled my plan. My name is Meera Silva.",Billing,Billing-2-4
+T0434,"Hi, Does the speaker come with a warranty? You can reach me at tharindu.rajan74@example.com. This is urgent.",General enquiry,General enquiry-3-1
+T0435,"Good morning, There is an extra charge on my bill that nobody explained. This is urgent.",Billing,Billing-7-2
+T0436,"Dear support, Order 9543 is marked as delivered but it is not here. Also, do you have any new products? Please help.",Delivery,Delivery-3-1
+T0437,"Hello, I am not able to sign in to my account. Can someone look into this?",Account access,Account access-3-4
+T0438,"Good morning, What does the warranty cover?",General enquiry,General enquiry-3-2
+T0439,"Hi, The headset is dead even after charging it. Call me on +1 202 555 0112. Thanks.",Technical issue,Technical issue-2-2
+T0440,"Hello, The parcel arrived damaged. Call me on +1 202 555 0191. Please help.",Delivery,Delivery-2-0
+T0441,"Hi, I paid once but was billed twice. Also, the last parcel came a little late. My name is Kasun Jayasuriya. Please help.",Billing,Billing-0-4
+T0442,"Hi, The sound stopped working after the update. Tharindu Rajan, tharindu.rajan78@example.com, +1 202 555 0124 Can someone look into this?",Technical issue,Technical issue-6-1
+T0443,"Hi, Please change the phone number for my account login.",Account access,Account access-6-3
+T0444,What are your opening hours? You can reach me at kasun.brown41@example.com. Can someone look into this?,General enquiry,General enquiry-0-0
+T0445,I see an unknown payment to your company on my bank statement. My name is Priya Kumar. Can someone look into this?,Billing,Billing-7-4
+T0446,"Hello, My account was suspended and I don't know why. By the way, are you open this weekend? Call me on +1 202 555 0116. Thanks.",Account access,Account access-7-0
+T0447,"Good morning, Is your shop open during the holidays? Call me on +1 202 555 0171. Can someone look into this?",General enquiry,General enquiry-0-3
+T0448,"Hello, I lost my phone and can't get the verification code. Also, the app has been a bit slow. Call me on +1 202 555 0137. I have contacted you before about this.",Account access,Account access-4-3
+T0449,"Dear support, My parcel was delivered to the wrong house. My name is Nimal Nazeer.",Delivery,Delivery-3-2
+T0450,"Hello, Charging the speaker does not work. By the way, are you open this weekend?",Technical issue,Technical issue-7-3
+T0451,"Hello, I am not able to sign in to my account. My name is Ayesha Brown. This is urgent.",Account access,Account access-3-4
+T0452,I tried two cards and both payments failed. Can someone look into this?,Billing,Billing-5-4
+T0453,"Dear support, The app freezes and I have to restart my phone. My name is Daniel Perera. Please help.",Technical issue,Technical issue-4-1
+T0454,"Hi, I was charged more than the price shown for the headset. I have contacted you before about this.",Billing,Billing-3-4
+T0455,The keyboard does not start any more. This is urgent.,Technical issue,Technical issue-2-1
+T0456,"Good morning, Someone else has logged in to my account. Also, the bill looked a bit high. Please help.",Account access,Account access-5-0
+T0457,Can the courier deliver on another day? Thanks.,Delivery,Delivery-7-3
+T0458,"Hi, Do you have any offers on the smart watch? I have contacted you before about this.",General enquiry,General enquiry-5-1
+T0459,"Good morning, The payment failed but the money left my bank.",Billing,Billing-5-1
+T0460,"Dear support, The website shows error 500. Please help.",Technical issue,Technical issue-1-0
+T0461,"Dear support, Can businesses place bulk orders with you? Can someone look into this?",General enquiry,General enquiry-7-2
+T0462,"Hi, I requested a password reset three times and received nothing. By the way, the courier was hard to reach. You can reach me at daniel.rajan80@example.com. Can someone look into this?",Account access,Account access-1-4
+T0463,"Can I buy a longer warranty for the tablet? By the way, I should update my password soon. My name is Kasun Jayasuriya. Thanks.",General enquiry,General enquiry-3-3
+T0464,"Hello, The update stops at 90 percent with an error. Also, the bill looked a bit high.",Technical issue,Technical issue-5-1
+T0465,"Good morning, What is your returns policy? Call me on +1 202 555 0143. Thanks.",General enquiry,General enquiry-6-0
+T0466,"Hello, Are you hiring at the moment? By the way, your website had an error yesterday. Nimal Jayasuriya, nimal.jayasuriya47@example.com, +1 202 555 0192 Can someone look into this?",General enquiry,General enquiry-7-1
+T0467,"The site gives an unknown error when I search. Also, the bill looked a bit high. My name is Daniel Nazeer. I have contacted you before about this.",Technical issue,Technical issue-1-4
+T0468,"Good morning, The website shows error 500. Can someone look into this?",Technical issue,Technical issue-1-0
+T0469,"Hello, How do I reset my password? Call me on +1 202 555 0184.",Account access,Account access-0-1
+T0470,"Good morning, Why was my account closed without notice? Can someone look into this?",Account access,Account access-7-4
+T0471,"Dear support, I received the wrong item. I have contacted you before about this.",Delivery,Delivery-4-0
+T0472,"Hello, There is no sound from my keyboard. Thanks.",Technical issue,Technical issue-6-0
+T0473,"Hello, I hear only noise when I use the keyboard. Kasun Kumar, kasun.kumar2@example.com, +1 202 555 0122 Can someone look into this?",Technical issue,Technical issue-6-3
+T0474,"Hi, Signing in takes me back to the login page. Ayesha Silva, ayesha.silva31@example.com, +1 202 555 0192 I have contacted you before about this.",Account access,Account access-3-3
+T0475,Who can I speak to about working with your company? Can someone look into this?,General enquiry,General enquiry-7-4
+T0476,"Hi, The wifi connection on the camera keeps dropping. You can reach me at ruwan.jayasuriya61@example.com. Thanks.",Technical issue,Technical issue-3-4
+T0477,"Hi, I am still waiting for my refund of $181.93. Can someone look into this?",Billing,Billing-1-1
+T0478,"Hi, What are your opening hours? I also have a small question about my last payment. Call me on +1 202 555 0180. Thanks.",General enquiry,General enquiry-0-0
+T0479,"Hi, I get an error message on every page of your site. I also have a small question about my last payment.",Technical issue,Technical issue-1-1
+T0480,"Hi, The parcel had someone else's camera in it.",Delivery,Delivery-4-2
+T0481,Two-factor authentication does not accept my code. Can someone look into this?,Account access,Account access-4-4
+T0482,"Dear support, The tracking number does not work. By the way, I should update my password soon. This is urgent.",Delivery,Delivery-1-1
+T0483,"Hello, I moved house, please send the parcel to my new address. My name is Fathima Lopez.",Delivery,Delivery-6-1
+T0484,"Hi, The speaker battery does not charge any more. You can reach me at meera.silva67@example.com. Can someone look into this?",Technical issue,Technical issue-7-1
+T0485,How do I reset my password? My name is Nimal Brown. This is urgent.,Account access,Account access-0-1
+T0486,"Dear support, The order is going to my old address. My name is Nimal Silva. Thanks.",Delivery,Delivery-6-2
+T0487,"Hello, What is this fee on my card statement? By the way, are you open this weekend? Please help.",Billing,Billing-7-1
+T0488,"Good morning, I ordered two items and only one arrived. Please help.",Delivery,Delivery-5-4
+T0489,"It says my login details are wrong but they are right. By the way, your website had an error yesterday. Can someone look into this?",Account access,Account access-3-2
+T0490,"Hello, My order 9919 has not arrived. Call me on +1 202 555 0168. Can someone look into this?",Delivery,Delivery-0-0
+T0491,"Dear support, The driver left my parcel in the rain and the box is damaged. This is urgent.",Delivery,Delivery-2-4
+T0492,"Hi, Please unlock my account. Can someone look into this?",Account access,Account access-2-1
+T0493,"Hello, The screen freezes when I upload a photo. Fathima Fernando, fathima.fernando15@example.com, +1 202 555 0151 Can someone look into this?",Technical issue,Technical issue-4-0
+T0494,"Good morning, How long is the warranty on the keyboard? Kasun Kumar, kasun.kumar60@example.com, +1 202 555 0102 Please help.",General enquiry,General enquiry-3-0
+T0495,"Good morning, Is there a store where I can see the camera? You can reach me at tharindu.lopez72@example.com. This is urgent.",General enquiry,General enquiry-1-2
+T0496,"Hello, What are your opening hours? Can someone look into this?",General enquiry,General enquiry-0-0
+T0497,"Hello, Do you have special offers for new customers? This is urgent.",General enquiry,General enquiry-5-4
+T0498,"Hi, Why was my account closed without notice? Call me on +1 202 555 0160. This is urgent.",Account access,Account access-7-4
+T0499,"Good morning, The site gives an unknown error when I search. Can someone look into this?",Technical issue,Technical issue-1-4
+T0500,"Hello, Pressing the power button on my smart watch does nothing. You can reach me at fathima.bandara53@example.com. I have contacted you before about this.",Technical issue,Technical issue-2-3
+T0501,"Hi, Does the headset come with a warranty? By the way, your website had an error yesterday.",General enquiry,General enquiry-3-1
+T0502,The site gives an unknown error when I search. My name is Kasun Silva. Can someone look into this?,Technical issue,Technical issue-1-4
+T0503,"Hi, I open the app and it shuts down straight away. Call me on +1 202 555 0116. Thanks.",Technical issue,Technical issue-0-4
+T0504,"Hello, Nobody came on the delivery day. This is urgent.",Delivery,Delivery-7-1
+T0505,"Good morning, The box was crushed when the courier delivered it. You can reach me at ruwan.perera48@example.com. This is urgent.",Delivery,Delivery-2-1
+T0506,"Hi, I don't recognise a charge of $101.97 from you. You can reach me at priya.nazeer39@example.com. Thanks.",Billing,Billing-7-0
+T0507,"Dear support, Tracking says delivered but I never received the parcel. Priya Nazeer, priya.nazeer58@example.com, +1 202 555 0179 I have contacted you before about this.",Delivery,Delivery-3-4
+T0508,"Hello, The page will not load and shows an error. Ayesha Bandara, ayesha.bandara18@example.com, +1 202 555 0181 Please help.",Technical issue,Technical issue-1-3
+T0509,"Good morning, I am still waiting for my parcel. This is urgent.",Delivery,Delivery-0-1
+T0510,"Good morning, Your website is broken, the page goes white. Please help.",Technical issue,Technical issue-1-2
+T0511,"Hi, I don't recognise a charge of $129.89 from you. By the way, I should update my password soon. Can someone look into this?",Billing,Billing-7-0
+T0512,"Hi, Videos in the app play without sound. Also, do you have any new products? My name is Daniel Bandara. This is urgent.",Technical issue,Technical issue-6-4
+T0513,"Hi, I need a new password because I can't remember mine. Please help.",Account access,Account access-0-2
+T0514,"Dear support, My bank statement shows a duplicate charge of $60.31. My name is Kasun Jayasuriya. Can someone look into this?",Billing,Billing-0-3
+T0515,"Hi, Is there a two year warranty on your products? Kasun Kumar, kasun.kumar24@example.com, +1 202 555 0193 This is urgent.",General enquiry,General enquiry-3-4
+T0516,"Hello, Please unlock my account. I have contacted you before about this.",Account access,Account access-2-1
+T0517,"Hi, You took the money for order 9797 two times. Also, do you have any new products? My name is Tharindu Bandara.",Billing,Billing-0-2
+T0518,"Hi, I ordered two items and only one arrived. Sofia Rajan, sofia.rajan12@example.com, +1 202 555 0106 Can someone look into this?",Delivery,Delivery-5-4
+T0519,"Hello, I never receive the code I need to log in. This is urgent.",Account access,Account access-4-1
+T0520,What is the address of your store?,General enquiry,General enquiry-1-4
+T0521,"Good morning, My order 1085 has not arrived.",Delivery,Delivery-0-0
+T0522,"Dear support, The reset link in the email does not open. By the way, are you open this weekend? Thanks.",Account access,Account access-1-3
+T0523,The courier missed the delivery slot. Please help.,Delivery,Delivery-7-0
+T0524,"Dear support, What does the warranty cover? By the way, I should update my password soon. Can someone look into this?",General enquiry,General enquiry-3-2
+T0525,"Good morning, The package arrived without the tablet. Also, logging in took me a few tries. You can reach me at meera.rajan11@example.com. Can someone look into this?",Delivery,Delivery-5-2
+T0526,"Hello, I never receive the code I need to log in. Also, the last parcel came a little late. My name is Fathima Fernando.",Account access,Account access-4-1
+T0527,"Hello, I get an error message on every page of your site. By the way, are you open this weekend?",Technical issue,Technical issue-1-1
+T0528,"Hi, The payment failed but the money left my bank. Call me on +1 202 555 0178.",Billing,Billing-5-1
+T0529,Your app closes by itself every few minutes.,Technical issue,Technical issue-0-1
+T0530,My account still uses my old email and I can't sign in. Please help.,Account access,Account access-6-4
+T0531,"Dear support, The battery on my tablet drains in an hour. My name is Kasun Nazeer.",Technical issue,Technical issue-7-0
+T0532,"Dear support, It says my account has been disabled. Also, the last parcel came a little late. My name is Nimal Perera. Thanks.",Account access,Account access-7-1
+T0533,"Hello, Bluetooth keeps disconnecting from my keyboard. Thanks.",Technical issue,Technical issue-3-0
+T0534,The driver left my parcel in the rain and the box is damaged.,Delivery,Delivery-2-4
+T0535,"Dear support, My tablet will not turn on. Also, logging in took me a few tries. I have contacted you before about this.",Technical issue,Technical issue-2-0
+T0536,"Hi, I got a login alert that was not me, please secure my account. My name is Nimal Silva. Thanks.",Account access,Account access-5-2
+T0537,"Hi, The package arrived without the camera. By the way, are you open this weekend? My name is Daniel Fernando. Can someone look into this?",Delivery,Delivery-5-2
+T0538,Can I get a VAT invoice for the tablet? You can reach me at priya.nazeer99@example.com. Thanks.,Billing,Billing-4-2
+T0539,"Dear support, One item is missing from my parcel. I have contacted you before about this.",Delivery,Delivery-5-0
+T0540,"Dear support, My headset was broken when the package arrived. By the way, are you open this weekend?",Delivery,Delivery-2-2
+T0541,"Good morning, I can't pair the smart watch with my phone over bluetooth. Thanks.",Technical issue,Technical issue-3-3
+T0542,"Good morning, How many days do I have to return a smart watch? Please help.",General enquiry,General enquiry-6-1
+T0543,"The driver says I was not home but I was here all day. Also, do you have any new products? Meera Silva, meera.silva45@example.com, +1 202 555 0159",Delivery,Delivery-7-2
+T0544,"Hi, The download fails each time I try to update the keyboard. My name is Ayesha Fernando. I have contacted you before about this.",Technical issue,Technical issue-5-4
+T0545,"It says my login details are wrong but they are right. Also, the bill looked a bit high. You can reach me at kasun.kumar64@example.com.",Account access,Account access-3-2
+T0546,"Dear support, The invoice total is wrong. This is urgent.",Billing,Billing-3-0
+T0547,Do you have more of the speaker in stock? My name is Daniel Fernando.,General enquiry,General enquiry-2-4
+T0548,"Good morning, Why am I billed for a subscription I ended? My name is Sofia Brown. Can someone look into this?",Billing,Billing-2-2
+T0549,"The driver left my parcel in the rain and the box is damaged. Also, the app has been a bit slow. Call me on +1 202 555 0183. Please help.",Delivery,Delivery-2-4
+T0550,"Hi, The discount code did not reduce the price. Call me on +1 202 555 0158. I have contacted you before about this.",Billing,Billing-6-0
+T0551,"Good morning, Can the courier deliver on another day? Also, do you have any new products?",Delivery,Delivery-7-3
+T0552,"Hi, I asked for a reset link but got no email. Call me on +1 202 555 0177. This is urgent.",Account access,Account access-1-1
+T0553,"Hello, The camera is dead even after charging it. Priya Silva, priya.silva7@example.com, +1 202 555 0150 Thanks.",Technical issue,Technical issue-2-2
+T0554,"Good morning, My voucher was accepted but I was charged the full amount. Call me on +1 202 555 0115. This is urgent.",Billing,Billing-6-2
+T0555,"Good morning, I was charged more than the price shown for the speaker. Also, the app has been a bit slow. Call me on +1 202 555 0107.",Billing,Billing-3-4
+T0556,"Hello, You took the money for order 3103 two times. Thanks.",Billing,Billing-0-2
+T0557,Nobody came on the delivery day. My name is Ayesha Nazeer. I have contacted you before about this.,Delivery,Delivery-7-1
+T0558,"Dear support, Tracking says delivered but I never received the parcel.",Delivery,Delivery-3-4
+T0559,"Good morning, The delivery is 3 days late. Also, logging in took me a few tries. Can someone look into this?",Delivery,Delivery-0-2
+T0560,"Hi, The app freezes and I have to restart my phone. This is urgent.",Technical issue,Technical issue-4-1
+T0561,"Hi, It says my account has been disabled. By the way, the courier was hard to reach. Can someone look into this?",Account access,Account access-7-1
+T0562,"Hi, You sent me a different product from the one I ordered. Sofia Bandara, sofia.bandara25@example.com, +1 202 555 0149 This is urgent.",Delivery,Delivery-4-1
+T0563,"Dear support, The wifi connection on the keyboard keeps dropping. Call me on +1 202 555 0137. Can someone look into this?",Technical issue,Technical issue-3-4
+T0564,"Good morning, There is no tracking update for my package. Kasun Fernando, kasun.fernando25@example.com, +1 202 555 0124",Delivery,Delivery-1-4
+T0565,"Hello, Is there a store where I can see the camera?",General enquiry,General enquiry-1-2
+T0566,Do you accept returns in the store? Call me on +1 202 555 0151. Please help.,General enquiry,General enquiry-6-3
+T0567,"Dear support, How long is the warranty on the camera? Also, the bill looked a bit high. Sofia Bandara, sofia.bandara41@example.com, +1 202 555 0108 Thanks.",General enquiry,General enquiry-3-0
+T0568,"Dear support, You sent me a different product from the one I ordered. I also have a small question about my last payment. Thanks.",Delivery,Delivery-4-1
+T0569,"Hello, Can I visit a shop to try the keyboard? Sofia Kumar, sofia.kumar70@example.com, +1 202 555 0123 Can someone look into this?",General enquiry,General enquiry-1-3
+T0570,"Good morning, Pressing the power button on my smart watch does nothing. Meera Perera, meera.perera34@example.com, +1 202 555 0156 This is urgent.",Technical issue,Technical issue-2-3
+T0571,"Good morning, I ordered a speaker and the package has something else. Also, do you have any new products? I have contacted you before about this.",Delivery,Delivery-4-3
+T0572,"Hello, Is the headset still available? Also, logging in took me a few tries. Call me on +1 202 555 0191. This is urgent.",General enquiry,General enquiry-2-3
+T0573,"Dear support, There is a sign in from another country on my account. You can reach me at meera.silva89@example.com. This is urgent.",Account access,Account access-5-3
+T0574,"Good morning, Can I visit a shop to try the keyboard? Fathima Rajan, fathima.rajan87@example.com, +1 202 555 0181 Can someone look into this?",General enquiry,General enquiry-1-3
+T0575,Do you accept returns in the store? My name is Daniel Brown. I have contacted you before about this.,General enquiry,General enquiry-6-3
+T0576,"Dear support, Why was I charged a fee of $189.32? Thanks.",Billing,Billing-7-3
+T0577,"Dear support, Please unlock my account. By the way, the courier was hard to reach. I have contacted you before about this.",Account access,Account access-2-1
+T0578,I am not able to sign in to my account. Call me on +1 202 555 0116. This is urgent.,Account access,Account access-3-4
+T0579,"Dear support, The headset will not connect to my wifi. My name is Daniel Brown. I have contacted you before about this.",Technical issue,Technical issue-3-1
+T0580,"Hi, The invoice total is wrong. Nimal Jayasuriya, nimal.jayasuriya46@example.com, +1 202 555 0147 Thanks.",Billing,Billing-3-0
+T0581,"Dear support, The password reset email never arrives. My name is Kasun Fernando. Can someone look into this?",Account access,Account access-1-0
+T0582,"Hi, I tried two cards and both payments failed. Thanks.",Billing,Billing-5-4
+T0583,"Hello, The wifi connection on the camera keeps dropping. Also, the bill looked a bit high. You can reach me at sofia.rajan34@example.com. This is urgent.",Technical issue,Technical issue-3-4
+T0584,"Good morning, My smart watch was broken when the package arrived. Can someone look into this?",Delivery,Delivery-2-2
+T0585,"Hi, The tracking page has not changed for 9 days. Can someone look into this?",Delivery,Delivery-1-0
+T0586,"Hello, It says my account is locked for security reasons. Call me on +1 202 555 0186. I have contacted you before about this.",Account access,Account access-2-3
+T0587,I can't log in even though my password is correct. Please help.,Account access,Account access-3-0
+T0588,"Good morning, I don't recognise a charge of $28.72 from you. By the way, the courier was hard to reach. You can reach me at priya.nazeer30@example.com. Can someone look into this?",Billing,Billing-7-0
+T0589,"Hello, The delivery is 13 days late.",Delivery,Delivery-0-2
+T0590,"Dear support, The driver delivered my package to someone else. Fathima Perera, fathima.perera75@example.com, +1 202 555 0130 Can someone look into this?",Delivery,Delivery-3-3
+T0591,"Dear support, Are you hiring at the moment? Also, the app has been a bit slow. Can someone look into this?",General enquiry,General enquiry-7-1
+T0592,"Hi, Bluetooth keeps disconnecting from my smart watch. My name is Priya Rajan. Can someone look into this?",Technical issue,Technical issue-3-0
+T0593,"Hi, The box was crushed when the courier delivered it.",Delivery,Delivery-2-1
+T0594,"Good morning, Is there a discount for buying more than one keyboard? Sofia Kumar, sofia.kumar76@example.com, +1 202 555 0173",General enquiry,General enquiry-5-3
+T0595,"Your website is broken, the page goes white. Kasun Fernando, kasun.fernando5@example.com, +1 202 555 0170 Thanks.",Technical issue,Technical issue-1-2
+T0596,"How long is the warranty on the keyboard? By the way, I should update my password soon. You can reach me at fathima.bandara92@example.com. This is urgent.",General enquiry,General enquiry-3-0
+T0597,"Hi, The screen freezes when I upload a photo. My name is Ayesha Silva. Thanks.",Technical issue,Technical issue-4-0
+T0598,"Good morning, The wrong colour arrived in my delivery. Also, the bill looked a bit high. You can reach me at priya.fernando39@example.com. I have contacted you before about this.",Delivery,Delivery-4-4
+T0599,"Hi, The app freezes and I have to restart my phone. By the way, I should update my password soon. Priya Silva, priya.silva59@example.com, +1 202 555 0156 Please help.",Technical issue,Technical issue-4-1
+T0600,Since the update the app crashes on my phone. Please help.,Technical issue,Technical issue-0-3
+T0601,"Good morning, Tracking says delivered but I never received the parcel. This is urgent.",Delivery,Delivery-3-4
+T0602,"Hello, Do you have a store in Colombo? Nimal Silva, nimal.silva24@example.com, +1 202 555 0164",General enquiry,General enquiry-1-0
+T0603,When is your next sale? Please help.,General enquiry,General enquiry-5-2
+T0604,"Good morning, The site gives an unknown error when I search. Can someone look into this?",Technical issue,Technical issue-1-4
+T0605,"Dear support, My bill says $51.50 but I agreed to a lower price. Call me on +1 202 555 0181. Please help.",Billing,Billing-3-1
+T0606,"Hello, My parcel was delivered to the wrong house.",Delivery,Delivery-3-2
+T0607,I paid once but was billed twice. I have contacted you before about this.,Billing,Billing-0-4
+T0608,What is the address of your store? Thanks.,General enquiry,General enquiry-1-4
+T0609,"Dear support, The login page rejects my username and password. Also, the app has been a bit slow. This is urgent.",Account access,Account access-3-1
+T0610,"Hi, What is this fee on my card statement? Please help.",Billing,Billing-7-1
+T0611,"Good morning, I received the wrong item.",Delivery,Delivery-4-0
+T0612,"Hello, How do I update the email on my account? Ayesha Kumar, ayesha.kumar61@example.com, +1 202 555 0194 This is urgent.",Account access,Account access-6-1
+T0613,"Hi, My smart watch has not worked properly since the last update. Also, the last parcel came a little late. My name is Kasun Nazeer.",Technical issue,Technical issue-5-3
+T0614,"Hello, Do you have special offers for new customers? My name is Tharindu Brown. This is urgent.",General enquiry,General enquiry-5-4
+T0615,"Hello, I moved house, please send the parcel to my new address.",Delivery,Delivery-6-1
+T0616,"Hi, It says my login details are wrong but they are right. Can someone look into this?",Account access,Account access-3-2
+T0617,"Hi, Do you offer a student discount? Also, the bill looked a bit high. I have contacted you before about this.",General enquiry,General enquiry-5-0
+T0618,"Hello, What are your opening hours? By the way, I should update my password soon. Sofia Brown, sofia.brown31@example.com, +1 202 555 0171 Thanks.",General enquiry,General enquiry-0-0
+T0619,The courier says my order was delivered but I have nothing. I have contacted you before about this.,Delivery,Delivery-3-0
+T0620,"I am still waiting for my refund of $135.05. By the way, I should update my password soon. My name is Fathima Lopez.",Billing,Billing-1-1
+T0621,"Hello, I can't install the new version of the app. Call me on +1 202 555 0150. I have contacted you before about this.",Technical issue,Technical issue-5-2
+T0622,"Hi, How do I update the email on my account? You can reach me at tharindu.jayasuriya12@example.com. This is urgent.",Account access,Account access-6-1
+T0623,"Hello, I lost my phone and can't get the verification code. By the way, your website had an error yesterday. Ruwan Nazeer, ruwan.nazeer9@example.com, +1 202 555 0175 Please help.",Account access,Account access-4-3
+T0624,"Good morning, I am not able to sign in to my account. I have contacted you before about this.",Account access,Account access-3-4
+T0625,The app freezes and I have to restart my phone. This is urgent.,Technical issue,Technical issue-4-1
+T0626,"Good morning, I would like to give feedback about your staff. By the way, I should update my password soon. Can someone look into this?",General enquiry,General enquiry-7-3
+T0627,"Hello, My username does not exist any more. By the way, your website had an error yesterday.",Account access,Account access-7-2
+T0628,"Hello, I typed the wrong delivery address. Thanks.",Delivery,Delivery-6-3
+T0629,Signing in takes me back to the login page. You can reach me at ayesha.nazeer30@example.com.,Account access,Account access-3-3
+T0630,"Dear support, What is the difference between the two tablet models? Also, the app has been a bit slow. You can reach me at ayesha.brown84@example.com.",General enquiry,General enquiry-4-1
+T0631,Can I change the delivery address for order 8461? This is urgent.,Delivery,Delivery-6-0
+T0632,"Hi, Can you correct the tax on my bill? Also, do you have any new products? This is urgent.",Billing,Billing-3-3
+T0633,"The login code you text me is always rejected. By the way, are you open this weekend? Call me on +1 202 555 0144. Can someone look into this?",Account access,Account access-4-2
+T0634,"Hi, What is your returns policy? By the way, the courier was hard to reach.",General enquiry,General enquiry-6-0
+T0635,"Hi, Can I buy a longer warranty for the tablet? Also, logging in took me a few tries. Meera Nazeer, meera.nazeer7@example.com, +1 202 555 0172 This is urgent.",General enquiry,General enquiry-3-3
+T0636,"Hi, The driver delivered my package to someone else. Please help.",Delivery,Delivery-3-3
+T0637,"Hi, I think my account was hacked. Thanks.",Account access,Account access-5-1
+T0638,"Good morning, The page freezes at checkout and the button does not work. My name is Ayesha Fernando. Can someone look into this?",Technical issue,Technical issue-4-4
+T0639,The login page rejects my username and password.,Account access,Account access-3-1
+T0640,"Good morning, I lost my phone and can't get the verification code. Call me on +1 202 555 0197. Can someone look into this?",Account access,Account access-4-3
+T0641,"Hello, I can't log in even though my password is correct. Also, do you have any new products? This is urgent.",Account access,Account access-3-0
+T0642,"Dear support, I received the wrong item. My name is Kasun Silva. Thanks.",Delivery,Delivery-4-0
+T0643,"Hello, The amount on my invoice does not match what I paid. You can reach me at ruwan.rajan76@example.com. This is urgent.",Billing,Billing-3-2
+T0644,"Hi, The website shows error 500.",Technical issue,Technical issue-1-0
+T0645,"Hello, Can you recommend a headset for my daughter? I have contacted you before about this.",General enquiry,General enquiry-4-3
+T0646,"Good morning, I am still waiting for my parcel. Kasun Fernando, kasun.fernando65@example.com, +1 202 555 0116",Delivery,Delivery-0-1
+T0647,"There is an extra charge on my bill that nobody explained. Priya Nazeer, priya.nazeer71@example.com, +1 202 555 0148 Thanks.",Billing,Billing-7-2
+T0648,"Good morning, Is there a discount for buying more than one speaker? Thanks.",General enquiry,General enquiry-5-3
+T0649,Please change the phone number for my account login.,Account access,Account access-6-3
+T0650,"Good morning, I typed the wrong delivery address. Thanks.",Delivery,Delivery-6-3
+T0651,"Dear support, I need a new password because I can't remember mine. By the way, the courier was hard to reach. You can reach me at kasun.rajan84@example.com. Thanks.",Account access,Account access-0-2
+T0652,"Hello, The amount on my invoice does not match what I paid. By the way, I should update my password soon. You can reach me at ruwan.brown76@example.com. Can someone look into this?",Billing,Billing-3-2
+T0653,"Hello, What is your returns policy? Call me on +1 202 555 0119. This is urgent.",General enquiry,General enquiry-6-0
+T0654,"Hi, A payment of $157.75 went out after I cancelled my plan. Ruwan Kumar, ruwan.kumar45@example.com, +1 202 555 0142 Can someone look into this?",Billing,Billing-2-4
+T0655,"The screen freezes when I upload a photo. Priya Kumar, priya.kumar45@example.com, +1 202 555 0184 Thanks.",Technical issue,Technical issue-4-0
+T0656,"Hi, Do you have special offers for new customers? Also, the bill looked a bit high. You can reach me at kasun.jayasuriya40@example.com. Thanks.",General enquiry,General enquiry-5-4
+T0657,"Good morning, I am still waiting for my parcel. Call me on +1 202 555 0139. This is urgent.",Delivery,Delivery-0-1
+T0658,"Good morning, Which tablet is best for travel? Call me on +1 202 555 0152. Can someone look into this?",General enquiry,General enquiry-4-2
+T0659,"Hello, I asked for a reset link but got no email. Also, the bill looked a bit high. Can someone look into this?",Account access,Account access-1-1
+T0660,"Somebody changed the password on my account. By the way, are you open this weekend? Can someone look into this?",Account access,Account access-5-4
+T0661,"Hello, The camera I ordered has not been delivered yet.",Delivery,Delivery-0-4
+T0662,"Hi, My profile has disappeared and I can't sign in. By the way, your website had an error yesterday. Call me on +1 202 555 0105. Thanks.",Account access,Account access-7-3
+T0663,"Hello, The parcel had someone else's camera in it. Thanks.",Delivery,Delivery-4-2
+T0664,"Hello, The order is going to my old address. My name is Tharindu Rajan. Can someone look into this?",Delivery,Delivery-6-2
+T0665,"Hi, There is a sign in from another country on my account. Call me on +1 202 555 0143. Please help.",Account access,Account access-5-3
+T0666,"Hi, You promised a refund but nothing has been paid to my card. Also, the last parcel came a little late. Can someone look into this?",Billing,Billing-1-4
+T0667,"Dear support, The tracking number does not work. Please help.",Delivery,Delivery-1-1
+T0668,"Hi, I hear only noise when I use the smart watch. By the way, the courier was hard to reach. Please help.",Technical issue,Technical issue-6-3
+T0669,"Hi, I have lost my password and can't log in. Ruwan Brown, ruwan.brown95@example.com, +1 202 555 0105 I have contacted you before about this.",Account access,Account access-0-4
+T0670,"Dear support, Your app closes by itself every few minutes. My name is Nimal Rajan. I have contacted you before about this.",Technical issue,Technical issue-0-1
+T0671,"Good morning, Can I buy a longer warranty for the smart watch? By the way, your website had an error yesterday. I have contacted you before about this.",General enquiry,General enquiry-3-3
+T0672,"Good morning, The login code you text me is always rejected. Please help.",Account access,Account access-4-2
+T0673,Do you accept returns in the store? You can reach me at ayesha.lopez38@example.com.,General enquiry,General enquiry-6-3
+T0674,"Hi, The invoice total is wrong. Can someone look into this?",Billing,Billing-3-0
+T0675,"Good morning, My username does not exist any more. Can someone look into this?",Account access,Account access-7-2
+T0676,I requested a password reset three times and received nothing. I have contacted you before about this.,Account access,Account access-1-4
+T0677,"Hello, Please deliver order 7184 to my office address. Also, the bill looked a bit high. Call me on +1 202 555 0118. Thanks.",Delivery,Delivery-6-4
+T0678,"Hi, The site gives an unknown error when I search. You can reach me at daniel.fernando46@example.com. This is urgent.",Technical issue,Technical issue-1-4
+T0679,"Good morning, Please help me reset the password for my account. This is urgent.",Account access,Account access-0-3
+T0680,"Good morning, Do you have more of the tablet in stock? This is urgent.",General enquiry,General enquiry-2-4
+T0681,"Hi, Why was my account closed without notice?",Account access,Account access-7-4
+T0682,"Hello, I waited all day and the driver never came with my parcel. Also, do you have any new products? Meera Brown, meera.brown83@example.com, +1 202 555 0190 Please help.",Delivery,Delivery-7-4
+T0683,"Good morning, Do you sell gift cards? Thanks.",General enquiry,General enquiry-7-0
+T0684,"I think my account was hacked. Meera Bandara, meera.bandara36@example.com, +1 202 555 0118 Please help.",Account access,Account access-5-1
+T0685,"Hello, Are you open on Sunday? Also, the bill looked a bit high. Call me on +1 202 555 0103. Thanks.",General enquiry,General enquiry-0-1
+T0686,"Hi, I received the wrong item. I have contacted you before about this.",Delivery,Delivery-4-0
+T0687,"Dear support, Are you hiring at the moment? Call me on +1 202 555 0119. I have contacted you before about this.",General enquiry,General enquiry-7-1
+T0688,"Good morning, I am still waiting for my refund of $163.85. Kasun Rajan, kasun.rajan54@example.com, +1 202 555 0185",Billing,Billing-1-1
+T0689,"Good morning, I get an error message on every page of your site. My name is Fathima Brown. This is urgent.",Technical issue,Technical issue-1-1
+T0690,"Hi, I received the wrong item. Also, logging in took me a few tries. I have contacted you before about this.",Delivery,Delivery-4-0
+T0691,My order 4831 has not arrived.,Delivery,Delivery-0-0
+T0692,"Dear support, The payment failed but the money left my bank. Thanks.",Billing,Billing-5-1
+T0693,"Hello, My camera gets very hot and the battery dies. Meera Bandara, meera.bandara38@example.com, +1 202 555 0169 Thanks.",Technical issue,Technical issue-7-2
+T0694,"Good morning, Tracking says my parcel is still in the warehouse. This is urgent.",Delivery,Delivery-1-2
+T0695,"I was locked out after too many login attempts. By the way, the courier was hard to reach. My name is Meera Lopez.",Account access,Account access-2-2
+T0696,"Hi, Please send me a receipt for my payment. I have contacted you before about this.",Billing,Billing-4-1
+T0697,"My headset will not turn on. Also, logging in took me a few tries. Please help.",Technical issue,Technical issue-2-0
+T0698,"Hello, Videos in the app play without sound.",Technical issue,Technical issue-6-4
+T0699,"Dear support, How many days do I have to return a tablet? Thanks.",General enquiry,General enquiry-6-1
+T0700,I see an unknown payment to your company on my bank statement. Thanks.,Billing,Billing-7-4
+T0701,"Good morning, I forgot my password. Please help.",Account access,Account access-0-0
+T0702,Is your shop open during the holidays? Please help.,General enquiry,General enquiry-0-3
+T0703,The wrong colour arrived in my delivery. Thanks.,Delivery,Delivery-4-4
+T0704,"Good morning, The amount on my invoice does not match what I paid. Please help.",Billing,Billing-3-2
+T0705,"Hi, I requested a password reset three times and received nothing. You can reach me at meera.kumar30@example.com. I have contacted you before about this.",Account access,Account access-1-4
+T0706,I waited all day and the driver never came with my parcel. You can reach me at fathima.fernando71@example.com. I have contacted you before about this.,Delivery,Delivery-7-4
+T0707,"Good morning, The reset link in the email does not open. I also have a small question about my last payment. This is urgent.",Account access,Account access-1-3
+T0708,"Hello, The parcel had someone else's smart watch in it. Please help.",Delivery,Delivery-4-2
+T0709,"Hi, I waited all day and the driver never came with my parcel. Call me on +1 202 555 0104. Can someone look into this?",Delivery,Delivery-7-4
+T0710,Something is missing from the box I received. Please help.,Delivery,Delivery-5-3
+T0711,"Hello, Do you accept returns in the store? This is urgent.",General enquiry,General enquiry-6-3
+T0712,"Good morning, My order 7926 has not arrived. My name is Ruwan Nazeer. Can someone look into this?",Delivery,Delivery-0-0
+T0713,Why was my account closed without notice? You can reach me at nimal.brown98@example.com. I have contacted you before about this.,Account access,Account access-7-4
+T0714,"Good morning, The package was open and wet on arrival. Thanks.",Delivery,Delivery-2-3
+T0715,"Dear support, The battery on my speaker drains in an hour. I have contacted you before about this.",Technical issue,Technical issue-7-0
+T0716,"Good morning, I don't recognise a charge of $279.92 from you. I have contacted you before about this.",Billing,Billing-7-0
+T0717,"Dear support, I can't track order 4594, the number is not valid. Also, the app has been a bit slow. You can reach me at fathima.brown27@example.com. Please help.",Delivery,Delivery-1-3
+T0718,"Good morning, My account still uses my old email and I can't sign in. Ayesha Kumar, ayesha.kumar91@example.com, +1 202 555 0184 Can someone look into this?",Account access,Account access-6-4
+T0719,"Dear support, I am not able to sign in to my account. Also, the last parcel came a little late.",Account access,Account access-3-4
+T0720,Please send me a receipt for my payment. You can reach me at kasun.jayasuriya26@example.com.,Billing,Billing-4-1
+T0721,My headset has not worked properly since the last update. Please help.,Technical issue,Technical issue-5-3
+T0722,The tracking page has not changed for 12 days. You can reach me at kasun.silva17@example.com. I have contacted you before about this.,Delivery,Delivery-1-0
+T0723,"Your website is broken, the page goes white. By the way, I should update my password soon. My name is Ayesha Lopez. Thanks.",Technical issue,Technical issue-1-2
+T0724,"Good morning, I can't track order 1162, the number is not valid. By the way, I should update my password soon. You can reach me at sofia.nazeer6@example.com. Thanks.",Delivery,Delivery-1-3
+T0725,Why am I billed for a subscription I ended? Can someone look into this?,Billing,Billing-2-2
+T0726,"Hello, Can businesses place bulk orders with you? By the way, the courier was hard to reach. You can reach me at nimal.nazeer82@example.com. Can someone look into this?",General enquiry,General enquiry-7-2
+T0727,"Hello, The mobile app keeps crashing on the settings page. By the way, I should update my password soon. Meera Lopez, meera.lopez96@example.com, +1 202 555 0198 I have contacted you before about this.",Technical issue,Technical issue-0-2
+T0728,"Hi, The promotion was not applied to my bill. By the way, the courier was hard to reach. Priya Lopez, priya.lopez63@example.com, +1 202 555 0111 Please help.",Billing,Billing-6-3
+T0729,"Hi, The verification code is not sent to my phone. I have contacted you before about this.",Account access,Account access-4-0
+T0730,"I can't track order 5909, the number is not valid. Please help.",Delivery,Delivery-1-3
+T0731,"Good morning, Are you open on Sunday? Call me on +1 202 555 0113. Thanks.",General enquiry,General enquiry-0-1
+T0732,I need to change the email address I use to log in. I also have a small question about my last payment. Please help.,Account access,Account access-6-0
+T0733,"Dear support, My credit card is refused every time I try to pay. You can reach me at ruwan.nazeer17@example.com. Thanks.",Billing,Billing-5-2
+T0734,"Good morning, The update stops at 90 percent with an error. My name is Ruwan Silva. This is urgent.",Technical issue,Technical issue-5-1
+T0735,"Hi, Your app closes by itself every few minutes. Meera Bandara, meera.bandara82@example.com, +1 202 555 0140 I have contacted you before about this.",Technical issue,Technical issue-0-1
+T0736,"Dear support, My credit card is refused every time I try to pay. My name is Priya Nazeer. This is urgent.",Billing,Billing-5-2
+T0737,"Dear support, The wrong colour arrived in my delivery. Also, the app has been a bit slow. This is urgent.",Delivery,Delivery-4-4
+T0738,"Hi, When does the Kandy store open? Please help.",General enquiry,General enquiry-0-4
+T0739,"Good morning, I can't find the receipt for the $75.04 I paid. My name is Meera Kumar. Please help.",Billing,Billing-4-3
+T0740,There is no sound from my speaker. Can someone look into this?,Technical issue,Technical issue-6-0
+T0741,"Dear support, I cancelled my subscription and you still took a payment. Ayesha Jayasuriya, ayesha.jayasuriya58@example.com, +1 202 555 0131 I have contacted you before about this.",Billing,Billing-2-0
+T0742,"Good morning, My plan was cancelled but I was charged again this month. Fathima Fernando, fathima.fernando7@example.com, +1 202 555 0132 Please help.",Billing,Billing-2-1
+T0743,I never receive the code I need to log in. Please help.,Account access,Account access-4-1
+T0744,"Good morning, Two-factor authentication does not accept my code. Also, the app has been a bit slow. Ayesha Silva, ayesha.silva17@example.com, +1 202 555 0102 This is urgent.",Account access,Account access-4-4
+T0745,"Dear support, I don't recognise a charge of $188.39 from you. You can reach me at ayesha.kumar98@example.com. This is urgent.",Billing,Billing-7-0
+T0746,"Hello, Pressing the power button on my smart watch does nothing. Ayesha Jayasuriya, ayesha.jayasuriya51@example.com, +1 202 555 0160",Technical issue,Technical issue-2-3
+T0747,The wrong colour arrived in my delivery. Please help.,Delivery,Delivery-4-4
+T0748,"Good morning, I typed the wrong password and now my account is blocked. Please help.",Account access,Account access-2-4
+T0749,"Hello, My order 7187 has not arrived. This is urgent.",Delivery,Delivery-0-0
+T0750,The mobile app keeps crashing on the settings page. I have contacted you before about this.,Technical issue,Technical issue-0-2
+T0751,"Good morning, Why am I billed for a subscription I ended? Please help.",Billing,Billing-2-2
+T0752,"Dear support, I waited all day and the driver never came with my parcel. My name is Sofia Silva.",Delivery,Delivery-7-4
+T0753,"Hi, The camera does not start any more. This is urgent.",Technical issue,Technical issue-2-1
+T0754,"Good morning, How long is the warranty on the smart watch? My name is Sofia Perera. Thanks.",General enquiry,General enquiry-3-0
+T0755,"Dear support, I can't find the receipt for the $278.30 I paid. Call me on +1 202 555 0198. Can someone look into this?",Billing,Billing-4-3
+T0756,"Good morning, My tablet stopped working and will not switch on.",Technical issue,Technical issue-2-4
+T0757,"The battery is empty after a few minutes of use. By the way, the courier was hard to reach. Thanks.",Technical issue,Technical issue-7-4
+T0758,"Good morning, I waited all day and the driver never came with my parcel. Call me on +1 202 555 0152. This is urgent.",Delivery,Delivery-7-4
+T0759,"Hi, The sound stopped working after the update. Call me on +1 202 555 0101. Thanks.",Technical issue,Technical issue-6-1
+T0760,"I requested a password reset three times and received nothing. Daniel Perera, daniel.perera12@example.com, +1 202 555 0154 Thanks.",Account access,Account access-1-4
+T0761,"The update stops at 90 percent with an error. Fathima Rajan, fathima.rajan29@example.com, +1 202 555 0191 This is urgent.",Technical issue,Technical issue-5-1
+T0762,"Good morning, When is your next sale? You can reach me at ayesha.fernando94@example.com. This is urgent.",General enquiry,General enquiry-5-2
+T0763,"Dear support, Is there a discount for buying more than one speaker? Call me on +1 202 555 0187. Thanks.",General enquiry,General enquiry-5-3
+T0764,"Hello, When will I get my money back for the keyboard I returned? By the way, are you open this weekend? Fathima Jayasuriya, fathima.jayasuriya97@example.com, +1 202 555 0149 I have contacted you before about this.",Billing,Billing-1-3
+T0765,"Your website is broken, the page goes white. My name is Meera Jayasuriya. I have contacted you before about this.",Technical issue,Technical issue-1-2
+T0766,"Hello, You did not take the discount off my payment. I have contacted you before about this.",Billing,Billing-6-4
+T0767,"Hi, The audio on the tablet is broken. I have contacted you before about this.",Technical issue,Technical issue-6-2
+T0768,"Hi, Two-factor authentication does not accept my code. Thanks.",Account access,Account access-4-4
+T0769,I was locked out after too many login attempts. Can someone look into this?,Account access,Account access-2-2
+T0770,"Good morning, My headset was broken when the package arrived. You can reach me at daniel.brown21@example.com. I have contacted you before about this.",Delivery,Delivery-2-2
+T0771,"Dear support, The driver says I was not home but I was here all day. You can reach me at fathima.jayasuriya52@example.com. Can someone look into this?",Delivery,Delivery-7-2
+T0772,"Hello, I can't track order 8794, the number is not valid. This is urgent.",Delivery,Delivery-1-3
+T0773,"Hello, Is there a discount for buying more than one keyboard? My name is Sofia Perera.",General enquiry,General enquiry-5-3
+T0774,"Someone else has logged in to my account. Also, the bill looked a bit high.",Account access,Account access-5-0
+T0775,"Hi, Only half of order 7946 was delivered.",Delivery,Delivery-5-1
+T0776,"Good morning, There is a sign in from another country on my account. Also, the last parcel came a little late. Call me on +1 202 555 0153. Please help.",Account access,Account access-5-3
+T0777,"Good morning, Payment for order 7532 was rejected by the bank. You can reach me at meera.silva35@example.com. Thanks.",Billing,Billing-5-3
+T0778,"Hi, Where is your nearest shop? Please help.",General enquiry,General enquiry-1-1
+T0779,"Good morning, What time does the store close?",General enquiry,General enquiry-0-2
+T0780,My credit card is refused every time I try to pay. I have contacted you before about this.,Billing,Billing-5-2
+T0781,"Hi, I ordered two items and only one arrived. Thanks.",Delivery,Delivery-5-4
+T0782,"Hi, Payment for order 1829 was rejected by the bank. By the way, I should update my password soon.",Billing,Billing-5-3
+T0783,"Hello, I would like to give feedback about your staff. Can someone look into this?",General enquiry,General enquiry-7-3
+T0784,"Dear support, My profile has disappeared and I can't sign in. Also, the bill looked a bit high. You can reach me at tharindu.nazeer87@example.com. I have contacted you before about this.",Account access,Account access-7-3
+T0785,"Dear support, I see an unknown payment to your company on my bank statement.",Billing,Billing-7-4
+T0786,"Dear support, The driver says I was not home but I was here all day. Also, do you have any new products? This is urgent.",Delivery,Delivery-7-2
+T0787,"Hi, Do you have any offers on the camera? Call me on +1 202 555 0192. I have contacted you before about this.",General enquiry,General enquiry-5-1
+T0788,"Good morning, My account is locked. Tharindu Perera, tharindu.perera31@example.com, +1 202 555 0155",Account access,Account access-2-0
+T0789,"Hello, When will I get my money back for the camera I returned? By the way, the courier was hard to reach. Please help.",Billing,Billing-1-3
+T0790,"Hi, Is your shop open during the holidays? Please help.",General enquiry,General enquiry-0-3
+T0791,"Hello, My account is locked. Call me on +1 202 555 0186. Can someone look into this?",Account access,Account access-2-0
+T0792,"Dear support, The login page rejects my username and password. Ayesha Rajan, ayesha.rajan84@example.com, +1 202 555 0185",Account access,Account access-3-1
+T0793,"Hello, My card payment was declined. Also, the app has been a bit slow. This is urgent.",Billing,Billing-5-0
+T0794,"Dear support, How long is the warranty on the keyboard? Can someone look into this?",General enquiry,General enquiry-3-0
+T0795,"Dear support, I requested a password reset three times and received nothing. You can reach me at kasun.jayasuriya99@example.com. I have contacted you before about this.",Account access,Account access-1-4
+T0796,"Good morning, The screen freezes when I upload a photo. Also, the bill looked a bit high. Sofia Kumar, sofia.kumar73@example.com, +1 202 555 0186 Thanks.",Technical issue,Technical issue-4-0
+T0797,"Hi, The parcel had someone else's speaker in it. Call me on +1 202 555 0167. This is urgent.",Delivery,Delivery-4-2
+T0798,"Hi, The tracking page has not changed for 13 days. You can reach me at ayesha.lopez81@example.com. Thanks.",Delivery,Delivery-1-0
+T0799,"The promotion was not applied to my bill. Priya Silva, priya.silva5@example.com, +1 202 555 0184 I have contacted you before about this.",Billing,Billing-6-3
+T0800,"Hi, Do you have special offers for new customers? Priya Kumar, priya.kumar86@example.com, +1 202 555 0148",General enquiry,General enquiry-5-4
+T0801,"Hello, My smart watch was broken when the package arrived. Call me on +1 202 555 0167. I have contacted you before about this.",Delivery,Delivery-2-2
+T0802,There is an extra charge on my bill that nobody explained. Please help.,Billing,Billing-7-2
+T0803,"Hi, It says my account has been disabled. Please help.",Account access,Account access-7-1
+T0804,"Dear support, My company needs a copy of the bill for order 8489. I have contacted you before about this.",Billing,Billing-4-4
+T0805,"Dear support, The promotion was not applied to my bill. By the way, are you open this weekend? Can someone look into this?",Billing,Billing-6-3
+T0806,"Hi, The password reset link says it has expired. This is urgent.",Account access,Account access-1-2
+T0807,"Hello, Who can I speak to about working with your company? This is urgent.",General enquiry,General enquiry-7-4
+T0808,Can I return a speaker if I don't like it? Please help.,General enquiry,General enquiry-6-2
+T0809,I asked for a reset link but got no email. My name is Tharindu Nazeer. Can someone look into this?,Account access,Account access-1-1
+T0810,"Good morning, Please deliver order 8764 to my office address. Thanks.",Delivery,Delivery-6-4
+T0811,"Hello, I typed the wrong password and now my account is blocked. This is urgent.",Account access,Account access-2-4
+T0812,"Videos in the app play without sound. By the way, the courier was hard to reach. I have contacted you before about this.",Technical issue,Technical issue-6-4
+T0813,My headset gets very hot and the battery dies. I also have a small question about my last payment.,Technical issue,Technical issue-7-2
+T0814,"Dear support, The speaker is dead even after charging it. You can reach me at meera.lopez84@example.com. Thanks.",Technical issue,Technical issue-2-2
+T0815,"Hi, The wifi connection on the headset keeps dropping.",Technical issue,Technical issue-3-4
+T0816,"Good morning, How many days do I have to return a smart watch? My name is Fathima Jayasuriya. This is urgent.",General enquiry,General enquiry-6-1
+T0817,"Dear support, My tablet will not turn on. Also, the last parcel came a little late. Can someone look into this?",Technical issue,Technical issue-2-0
+T0818,"Dear support, I am still waiting for my parcel. Also, do you have any new products? I have contacted you before about this.",Delivery,Delivery-0-1
+T0819,"Hello, It says my account is locked for security reasons. Ayesha Bandara, ayesha.bandara14@example.com, +1 202 555 0187 This is urgent.",Account access,Account access-2-3
+T0820,"Hello, Can businesses place bulk orders with you? Please help.",General enquiry,General enquiry-7-2
+T0821,Can you correct the tax on my bill? Call me on +1 202 555 0154.,Billing,Billing-3-3
+T0822,"Hello, Charging the keyboard does not work. Ruwan Brown, ruwan.brown25@example.com, +1 202 555 0167 I have contacted you before about this.",Technical issue,Technical issue-7-3
+T0823,"Why was I charged a fee of $91.87? By the way, the courier was hard to reach. Ayesha Fernando, ayesha.fernando56@example.com, +1 202 555 0135 This is urgent.",Billing,Billing-7-3
+T0824,"Hi, My bill says $145.01 but I agreed to a lower price. I have contacted you before about this.",Billing,Billing-3-1
+T0825,Please send me a receipt for my payment. My name is Fathima Jayasuriya. I have contacted you before about this.,Billing,Billing-4-1
+T0826,"Good morning, I was locked out after too many login attempts. I have contacted you before about this.",Account access,Account access-2-2
+T0827,"Good morning, Where is your nearest shop? My name is Nimal Kumar. Please help.",General enquiry,General enquiry-1-1
+T0828,"Dear support, Somebody changed the password on my account. You can reach me at priya.nazeer60@example.com. Thanks.",Account access,Account access-5-4
+T0829,"Hi, The audio on the keyboard is broken. Kasun Kumar, kasun.kumar16@example.com, +1 202 555 0189 This is urgent.",Technical issue,Technical issue-6-2
+T0830,"The driver says I was not home but I was here all day. By the way, are you open this weekend? Fathima Silva, fathima.silva41@example.com, +1 202 555 0143 Thanks.",Delivery,Delivery-7-2
+T0831,"Dear support, The package was open and wet on arrival. My name is Meera Kumar. I have contacted you before about this.",Delivery,Delivery-2-3
+T0832,"Dear support, I cancelled my subscription and you still took a payment. This is urgent.",Billing,Billing-2-0
+T0833,"Hello, The parcel had someone else's speaker in it. You can reach me at ruwan.nazeer76@example.com.",Delivery,Delivery-4-2
+T0834,The reset link in the email does not open. Can someone look into this?,Account access,Account access-1-3
+T0835,"Good morning, The parcel arrived damaged. Call me on +1 202 555 0165. Can someone look into this?",Delivery,Delivery-2-0
+T0836,"Hi, I can't pair the tablet with my phone over bluetooth. By the way, are you open this weekend? Call me on +1 202 555 0158. Can someone look into this?",Technical issue,Technical issue-3-3
+T0837,"Good morning, I moved house, please send the parcel to my new address. Also, the bill looked a bit high. This is urgent.",Delivery,Delivery-6-1
+T0838,"Dear support, Nobody came on the delivery day. By the way, I should update my password soon. Ayesha Fernando, ayesha.fernando91@example.com, +1 202 555 0198 This is urgent.",Delivery,Delivery-7-1
+T0839,"Dear support, Please change the phone number for my account login. By the way, your website had an error yesterday. I have contacted you before about this.",Account access,Account access-6-3
+T0840,"My smart watch gets very hot and the battery dies. Fathima Kumar, fathima.kumar1@example.com, +1 202 555 0199",Technical issue,Technical issue-7-2
+T0841,"Good morning, Do you have more of the headset in stock? I have contacted you before about this.",General enquiry,General enquiry-2-4
+T0842,"Good morning, The box was crushed when the courier delivered it. Call me on +1 202 555 0157. Please help.",Delivery,Delivery-2-1
+T0843,"Hi, Please help me reset the password for my account. Can someone look into this?",Account access,Account access-0-3
+T0844,"Hello, My parcel was delivered to the wrong house. Also, the app has been a bit slow. My name is Ayesha Brown. I have contacted you before about this.",Delivery,Delivery-3-2
+T0845,I can't pair the speaker with my phone over bluetooth. You can reach me at priya.nazeer2@example.com. Please help.,Technical issue,Technical issue-3-3
+T0846,"Dear support, Since the update the app crashes on my phone.",Technical issue,Technical issue-0-3
+T0847,"Hi, Which tablet do you recommend for a beginner? Call me on +1 202 555 0159.",General enquiry,General enquiry-4-0
+T0848,"Good morning, You sent me a different product from the one I ordered. Also, do you have any new products? Can someone look into this?",Delivery,Delivery-4-1
+T0849,"Good morning, My speaker loses its connection every few minutes. I have contacted you before about this.",Technical issue,Technical issue-3-2
+T0850,"The password reset link says it has expired. Nimal Jayasuriya, nimal.jayasuriya53@example.com, +1 202 555 0111 Thanks.",Account access,Account access-1-2
+T0851,"Hello, The box was crushed when the courier delivered it. Can someone look into this?",Delivery,Delivery-2-1
+T0852,"Dear support, How do I update the email on my account? Call me on +1 202 555 0153. Thanks.",Account access,Account access-6-1
+T0853,"Dear support, Your website is broken, the page goes white. Thanks.",Technical issue,Technical issue-1-2
+T0854,"Hello, Tracking says my parcel is still in the warehouse. Nimal Bandara, nimal.bandara7@example.com, +1 202 555 0137 Can someone look into this?",Delivery,Delivery-1-2
+T0855,"Hello, I need an invoice for order 9394. Can someone look into this?",Billing,Billing-4-0
+T0856,"Hello, Will the camera be back in stock soon? By the way, your website had an error yesterday. Call me on +1 202 555 0178. Can someone look into this?",General enquiry,General enquiry-2-2
+T0857,"Dear support, It says my account is locked for security reasons. Also, the last parcel came a little late. Please help.",Account access,Account access-2-3
+T0858,"Hi, I open the app and it shuts down straight away. Thanks.",Technical issue,Technical issue-0-4
+T0859,"Hi, Is there a two year warranty on your products? Can someone look into this?",General enquiry,General enquiry-3-4
+T0860,"Hi, My smart watch gets very hot and the battery dies. Call me on +1 202 555 0171. Can someone look into this?",Technical issue,Technical issue-7-2
+T0861,"Hello, What is this fee on my card statement? By the way, are you open this weekend?",Billing,Billing-7-1
+T0862,"Hello, My smart watch gets very hot and the battery dies. Priya Perera, priya.perera6@example.com, +1 202 555 0174",Technical issue,Technical issue-7-2
+T0863,The download fails each time I try to update the camera. Please help.,Technical issue,Technical issue-5-4
+T0864,"Hi, Can I change the delivery address for order 8910? Also, logging in took me a few tries. Sofia Perera, sofia.perera89@example.com, +1 202 555 0124 Can someone look into this?",Delivery,Delivery-6-0
+T0865,"Good morning, Tracking says delivered but I never received the parcel. Please help.",Delivery,Delivery-3-4
+T0866,"Dear support, I got a login alert that was not me, please secure my account. I also have a small question about my last payment. Thanks.",Account access,Account access-5-2
+T0867,"Hello, My voucher was accepted but I was charged the full amount. My name is Daniel Brown. Can someone look into this?",Billing,Billing-6-2
+T0868,"Hi, I can't pair the smart watch with my phone over bluetooth. Thanks.",Technical issue,Technical issue-3-3
+T0869,"Good morning, I need a new password because I can't remember mine. This is urgent.",Account access,Account access-0-2
+T0870,"Good morning, I need a new password because I can't remember mine. Also, do you have any new products? Can someone look into this?",Account access,Account access-0-2
+T0871,"Good morning, It says my login details are wrong but they are right. I also have a small question about my last payment. I have contacted you before about this.",Account access,Account access-3-2
+T0872,"Dear support, There are two payments for the same order on my card. Please help.",Billing,Billing-0-1
+T0873,"Good morning, Can the courier deliver on another day? Call me on +1 202 555 0127. Thanks.",Delivery,Delivery-7-3
+T0874,"Dear support, What is the difference between the two headset models? My name is Kasun Bandara. I have contacted you before about this.",General enquiry,General enquiry-4-1
+T0875,"Hello, My credit card is refused every time I try to pay. Thanks.",Billing,Billing-5-2
+T0876,"Hello, The app crashes when I open it. Please help.",Technical issue,Technical issue-0-0
+T0877,"Good morning, The package arrived without the camera.",Delivery,Delivery-5-2
+T0878,"Good morning, The parcel had someone else's smart watch in it. You can reach me at kasun.rajan28@example.com.",Delivery,Delivery-4-2
+T0879,"Hello, Please refund the $186.99 you took last week. Thanks.",Billing,Billing-1-0
+T0880,"Good morning, There is a sign in from another country on my account. You can reach me at fathima.perera85@example.com. Thanks.",Account access,Account access-5-3
+T0881,"Hi, Please deliver order 5014 to my office address. By the way, your website had an error yesterday.",Delivery,Delivery-6-4
+T0882,"Good morning, Does the headset come with a warranty? Ayesha Silva, ayesha.silva29@example.com, +1 202 555 0172 I have contacted you before about this.",General enquiry,General enquiry-3-1
+T0883,"Dear support, I paid full price although I had a discount code. My name is Sofia Lopez.",Billing,Billing-6-1
+T0884,The promotion was not applied to my bill. Call me on +1 202 555 0102. Can someone look into this?,Billing,Billing-6-3
+T0885,"Hello, The courier says my order was delivered but I have nothing. Thanks.",Delivery,Delivery-3-0
+T0886,"Hello, When will I get my money back for the camera I returned? Daniel Nazeer, daniel.nazeer70@example.com, +1 202 555 0159 Please help.",Billing,Billing-1-3
+T0887,"Dear support, I got a login alert that was not me, please secure my account. Can someone look into this?",Account access,Account access-5-2
+T0888,"Hi, The software update failed. Also, logging in took me a few tries. You can reach me at daniel.bandara38@example.com. This is urgent.",Technical issue,Technical issue-5-0
+T0889,"Hello, Order 9313 is marked as delivered but it is not here. Thanks.",Delivery,Delivery-3-1
+T0890,"Hello, Tracking says my parcel is still in the warehouse. Thanks.",Delivery,Delivery-1-2
+T0891,"Hi, Do you have a store in Colombo? I have contacted you before about this.",General enquiry,General enquiry-1-0
+T0892,"Hello, One item is missing from my parcel. Call me on +1 202 555 0142. Thanks.",Delivery,Delivery-5-0
+T0893,"Good morning, The tracking page has not changed for 11 days. Can someone look into this?",Delivery,Delivery-1-0
+T0894,"Good morning, Signing in takes me back to the login page. Also, do you have any new products? Can someone look into this?",Account access,Account access-3-3
+T0895,"Hi, My company needs a copy of the bill for order 7397. You can reach me at nimal.nazeer9@example.com.",Billing,Billing-4-4
+T0896,"Hello, I can't access the old email linked to my account. Sofia Kumar, sofia.kumar32@example.com, +1 202 555 0147 Please help.",Account access,Account access-6-2
+T0897,"Hi, Everything hangs when I press the button. Tharindu Rajan, tharindu.rajan80@example.com, +1 202 555 0199 Thanks.",Technical issue,Technical issue-4-3
+T0898,"Good morning, The audio on the camera is broken. By the way, I should update my password soon. You can reach me at priya.lopez35@example.com. Can someone look into this?",Technical issue,Technical issue-6-2
+T0899,"Hello, Bluetooth keeps disconnecting from my smart watch. Also, do you have any new products?",Technical issue,Technical issue-3-0
+T0900,"Hello, Can I get a VAT invoice for the camera? My name is Daniel Fernando. This is urgent.",Billing,Billing-4-2
+T0901,"Hi, Does the keyboard come with a warranty? I have contacted you before about this.",General enquiry,General enquiry-3-1
+T0902,"Hi, The website shows error 500. By the way, are you open this weekend? Thanks.",Technical issue,Technical issue-1-0
+T0903,"Dear support, Signing in takes me back to the login page. Thanks.",Account access,Account access-3-3
+T0904,"Hi, The reset link in the email does not open. I have contacted you before about this.",Account access,Account access-1-3
+T0905,"Hi, The reset link in the email does not open. Also, the bill looked a bit high. I have contacted you before about this.",Account access,Account access-1-3
+T0906,"The verification code is not sent to my phone. By the way, your website had an error yesterday. Please help.",Account access,Account access-4-0
+T0907,"Hello, Who can I speak to about working with your company? Fathima Kumar, fathima.kumar37@example.com, +1 202 555 0114 Thanks.",General enquiry,General enquiry-7-4
+T0908,"Hello, Charging the smart watch does not work. Thanks.",Technical issue,Technical issue-7-3
+T0909,"Hi, Can you recommend a headset for my daughter? Also, the bill looked a bit high. Please help.",General enquiry,General enquiry-4-3
+T0910,"Hi, The smart watch will not connect to my wifi. Call me on +1 202 555 0190. Can someone look into this?",Technical issue,Technical issue-3-1
+T0911,"Dear support, Do you have special offers for new customers? By the way, your website had an error yesterday.",General enquiry,General enquiry-5-4
+T0912,"Good morning, Please deliver order 8543 to my office address. Also, the app has been a bit slow. Please help.",Delivery,Delivery-6-4
+T0913,"Hello, The tablet I ordered has not been delivered yet. Can someone look into this?",Delivery,Delivery-0-4
+T0914,"Dear support, I paid full price although I had a discount code. This is urgent.",Billing,Billing-6-1
+T0915,"Hello, The mobile app keeps crashing on the settings page. Call me on +1 202 555 0194.",Technical issue,Technical issue-0-2
+T0916,"Hi, Why was I charged a fee of $216.49? Thanks.",Billing,Billing-7-3
+T0917,"Hi, Which smart watch do you recommend for a beginner? I have contacted you before about this.",General enquiry,General enquiry-4-0
+T0918,"Hello, The amount on my invoice does not match what I paid. You can reach me at nimal.fernando2@example.com. I have contacted you before about this.",Billing,Billing-3-2
+T0919,"Hello, Two-factor authentication does not accept my code. Ayesha Silva, ayesha.silva3@example.com, +1 202 555 0199 Can someone look into this?",Account access,Account access-4-4
+T0920,"I moved house, please send the parcel to my new address. Call me on +1 202 555 0193. Thanks.",Delivery,Delivery-6-1
+T0921,"Good morning, The page will not load and shows an error. By the way, I should update my password soon. My name is Nimal Fernando. Please help.",Technical issue,Technical issue-1-3
+T0922,"Hello, Do you sell gift cards? Also, the last parcel came a little late. This is urgent.",General enquiry,General enquiry-7-0
+T0923,"Hello, The delivery is 10 days late. Fathima Silva, fathima.silva80@example.com, +1 202 555 0185 Can someone look into this?",Delivery,Delivery-0-2
+T0924,"Dear support, My bill says $122.77 but I agreed to a lower price.",Billing,Billing-3-1
+T0925,"Good morning, Is the smart watch available in black? Call me on +1 202 555 0186. Thanks.",General enquiry,General enquiry-2-1
+T0926,"Hello, A payment of $74.08 went out after I cancelled my plan. This is urgent.",Billing,Billing-2-4
+T0927,"Dear support, I can't access the old email linked to my account. This is urgent.",Account access,Account access-6-2
+T0928,Can I exchange the camera for another model? Please help.,General enquiry,General enquiry-6-4
+T0929,"Hello, My company needs a copy of the bill for order 3352. Thanks.",Billing,Billing-4-4
+T0930,"Good morning, My parcel was delivered to the wrong house. Call me on +1 202 555 0196. I have contacted you before about this.",Delivery,Delivery-3-2
+T0931,"Hello, Can I get a VAT invoice for the keyboard? By the way, the courier was hard to reach. Call me on +1 202 555 0180. Please help.",Billing,Billing-4-2
+T0932,"Good morning, The password reset link says it has expired. Also, the last parcel came a little late. Please help.",Account access,Account access-1-2
+T0933,"Hello, There is an extra charge on my bill that nobody explained. Thanks.",Billing,Billing-7-2
+T0934,Please send me a receipt for my payment. This is urgent.,Billing,Billing-4-1
+T0935,"Good morning, The promotion was not applied to my bill. I have contacted you before about this.",Billing,Billing-6-3
+T0936,"Hello, It says my login details are wrong but they are right.",Account access,Account access-3-2
+T0937,"Hello, One item is missing from my parcel. Call me on +1 202 555 0193. I have contacted you before about this.",Delivery,Delivery-5-0
+T0938,"Dear support, You sent me a different product from the one I ordered. Also, logging in took me a few tries. Thanks.",Delivery,Delivery-4-1
+T0939,"Hello, Tracking says my parcel is still in the warehouse.",Delivery,Delivery-1-2
+T0940,"Hi, I have lost my password and can't log in. My name is Priya Brown. I have contacted you before about this.",Account access,Account access-0-4
+T0941,"Hi, How do I reset my password? I also have a small question about my last payment. You can reach me at nimal.nazeer27@example.com. Thanks.",Account access,Account access-0-1
+T0942,"Hi, Can businesses place bulk orders with you? Meera Jayasuriya, meera.jayasuriya73@example.com, +1 202 555 0101 Please help.",General enquiry,General enquiry-7-2
+T0943,"Good morning, Is there a two year warranty on your products? My name is Nimal Bandara. Can someone look into this?",General enquiry,General enquiry-3-4
+T0944,What is the address of your store? Thanks.,General enquiry,General enquiry-1-4
+T0945,"Good morning, Two-factor authentication does not accept my code. You can reach me at tharindu.perera96@example.com. Thanks.",Account access,Account access-4-4
+T0946,My headset screen is frozen and does not respond. Can someone look into this?,Technical issue,Technical issue-4-2
+T0947,"Good morning, When does the Kandy store open? By the way, your website had an error yesterday. This is urgent.",General enquiry,General enquiry-0-4
+T0948,"Dear support, I can't access the old email linked to my account.",Account access,Account access-6-2
+T0949,"Hi, Bluetooth keeps disconnecting from my camera. You can reach me at daniel.lopez83@example.com. Can someone look into this?",Technical issue,Technical issue-3-0
+T0950,"Dear support, Please send me a receipt for my payment. By the way, your website had an error yesterday. You can reach me at fathima.silva65@example.com. Please help.",Billing,Billing-4-1
+T0951,"Dear support, Since the update the app crashes on my phone. Can someone look into this?",Technical issue,Technical issue-0-3
+T0952,"Good morning, Can I return a speaker if I don't like it? You can reach me at daniel.rajan3@example.com. This is urgent.",General enquiry,General enquiry-6-2
+T0953,"Hello, I typed the wrong delivery address. By the way, are you open this weekend? Fathima Fernando, fathima.fernando24@example.com, +1 202 555 0198 This is urgent.",Delivery,Delivery-6-3
+T0954,"Hello, I forgot my password. Ayesha Nazeer, ayesha.nazeer62@example.com, +1 202 555 0122",Account access,Account access-0-0
+T0955,Are you open on Sunday? Please help.,General enquiry,General enquiry-0-1
+T0956,"Hi, Will the tablet be back in stock soon? Thanks.",General enquiry,General enquiry-2-2
+T0957,"Hi, I was charged twice for order 1409. I have contacted you before about this.",Billing,Billing-0-0
+T0958,"Dear support, There is a sign in from another country on my account. Call me on +1 202 555 0127. This is urgent.",Account access,Account access-5-3
+T0959,"Good morning, Do you have the headset in other colours? Nimal Jayasuriya, nimal.jayasuriya59@example.com, +1 202 555 0115 Please help.",General enquiry,General enquiry-2-0
+T0960,The login code you text me is always rejected. This is urgent.,Account access,Account access-4-2
+T0961,"Dear support, Only half of order 9529 was delivered. My name is Fathima Silva.",Delivery,Delivery-5-1
+T0962,Can I exchange the speaker for another model?,General enquiry,General enquiry-6-4
+T0963,"The battery on my speaker drains in an hour. By the way, the courier was hard to reach. Thanks.",Technical issue,Technical issue-7-0
+T0964,"Please unlock my account. Also, do you have any new products?",Account access,Account access-2-1
+T0965,I typed the wrong delivery address. I have contacted you before about this.,Delivery,Delivery-6-3
+T0966,"Hello, Only half of order 7852 was delivered. This is urgent.",Delivery,Delivery-5-1
+T0967,"Dear support, There is no sound from my camera. By the way, I should update my password soon. My name is Priya Bandara. I have contacted you before about this.",Technical issue,Technical issue-6-0
+T0968,"Good morning, The battery is empty after a few minutes of use. This is urgent.",Technical issue,Technical issue-7-4
+T0969,How do I reset my password? Call me on +1 202 555 0103. Thanks.,Account access,Account access-0-1
+T0970,"Hi, I was charged more than the price shown for the speaker. By the way, the courier was hard to reach. Sofia Bandara, sofia.bandara28@example.com, +1 202 555 0119 Thanks.",Billing,Billing-3-4
+T0971,My plan was cancelled but I was charged again this month. My name is Ruwan Fernando. I have contacted you before about this.,Billing,Billing-2-1
+T0972,"Hi, Is the headset available in black? Please help.",General enquiry,General enquiry-2-1
+T0973,"Good morning, The invoice total is wrong. You can reach me at daniel.jayasuriya59@example.com. Can someone look into this?",Billing,Billing-3-0
+T0974,"Good morning, Why was I charged a fee of $199.91? Ayesha Silva, ayesha.silva1@example.com, +1 202 555 0139 This is urgent.",Billing,Billing-7-3
+T0975,"Hello, I typed the wrong delivery address. Also, logging in took me a few tries. You can reach me at ayesha.perera78@example.com. Can someone look into this?",Delivery,Delivery-6-3
+T0976,Do you have the smart watch in other colours? Can someone look into this?,General enquiry,General enquiry-2-0
+T0977,"Hello, You took the money for order 1949 two times. I have contacted you before about this.",Billing,Billing-0-2
+T0978,"Hello, The amount on my invoice does not match what I paid. Ayesha Kumar, ayesha.kumar90@example.com, +1 202 555 0138 Please help.",Billing,Billing-3-2
+T0979,"Hello, The payment failed but the money left my bank. Call me on +1 202 555 0170. Can someone look into this?",Billing,Billing-5-1
+T0980,"Dear support, Payment for order 5681 was rejected by the bank. By the way, the courier was hard to reach. This is urgent.",Billing,Billing-5-3
+T0981,"Good morning, I requested a password reset three times and received nothing. This is urgent.",Account access,Account access-1-4
+T0982,Where is my order? It was due on Monday. Call me on +1 202 555 0103. Can someone look into this?,Delivery,Delivery-0-3
+T0983,"Hi, The login code you text me is always rejected. Call me on +1 202 555 0182. Can someone look into this?",Account access,Account access-4-2
+T0984,"Good morning, The parcel arrived damaged. You can reach me at priya.jayasuriya55@example.com. This is urgent.",Delivery,Delivery-2-0
+T0985,When is your next sale? You can reach me at priya.jayasuriya88@example.com.,General enquiry,General enquiry-5-2
+T0986,I was locked out after too many login attempts.,Account access,Account access-2-2
+T0987,"I would like to give feedback about your staff. By the way, I should update my password soon. This is urgent.",General enquiry,General enquiry-7-3
+T0988,"Hello, The download fails each time I try to update the smart watch. Can someone look into this?",Technical issue,Technical issue-5-4
+T0989,"Hello, What does the warranty cover? Can someone look into this?",General enquiry,General enquiry-3-2
+T0990,"Hi, My company needs a copy of the bill for order 9576. I have contacted you before about this.",Billing,Billing-4-4
+T0991,"Dear support, Something is missing from the box I received. Call me on +1 202 555 0131. Please help.",Delivery,Delivery-5-3
+T0992,"Dear support, The tracking page has not changed for 14 days. Priya Brown, priya.brown15@example.com, +1 202 555 0135 Thanks.",Delivery,Delivery-1-0
+T0993,"Hello, Please refund the $216.03 you took last week. Can someone look into this?",Billing,Billing-1-0
+T0994,I forgot my password. This is urgent.,Account access,Account access-0-0
+T0995,"Good morning, I moved house, please send the parcel to my new address. Also, do you have any new products? My name is Daniel Nazeer. Can someone look into this?",Delivery,Delivery-6-1
+T0996,"Good morning, Where is your nearest shop? My name is Meera Jayasuriya. This is urgent.",General enquiry,General enquiry-1-1
+T0997,"Good morning, The tablet will not connect to my wifi. This is urgent.",Technical issue,Technical issue-3-1
+T0998,"Hi, I paid once but was billed twice. By the way, I should update my password soon. My name is Sofia Rajan. I have contacted you before about this.",Billing,Billing-0-4
+T0999,"Hi, The package was open and wet on arrival. Also, the bill looked a bit high. My name is Nimal Bandara. Can someone look into this?",Delivery,Delivery-2-3
+T1000,"Hello, I paid once but was billed twice.",Billing,Billing-0-4
+T1001,"My tablet stopped working and will not switch on. Also, do you have any new products? Fathima Rajan, fathima.rajan7@example.com, +1 202 555 0195 This is urgent.",Technical issue,Technical issue-2-4
+T1002,"Hi, I think my account was hacked.",Account access,Account access-5-1
+T1003,"Hi, The website shows error 500. Call me on +1 202 555 0131.",Technical issue,Technical issue-1-0
+T1004,I ordered a camera and the package has something else. Please help.,Delivery,Delivery-4-3
+T1005,"Good morning, The courier missed the delivery slot. Kasun Perera, kasun.perera51@example.com, +1 202 555 0154 I have contacted you before about this.",Delivery,Delivery-7-0
+T1006,Everything hangs when I press the button. This is urgent.,Technical issue,Technical issue-4-3
+T1007,"Hi, I think my account was hacked. Call me on +1 202 555 0163.",Account access,Account access-5-1
+T1008,Is the newer headset model better? Can someone look into this?,General enquiry,General enquiry-4-4
+T1009,"Good morning, The smart watch is dead even after charging it. Ayesha Perera, ayesha.perera7@example.com, +1 202 555 0149",Technical issue,Technical issue-2-2
+T1010,"Good morning, You did not take the discount off my payment. Also, do you have any new products? This is urgent.",Billing,Billing-6-4
+T1011,"Dear support, Is the smart watch still available? You can reach me at priya.silva76@example.com. Can someone look into this?",General enquiry,General enquiry-2-3
+T1012,Please refund the $288.38 you took last week. You can reach me at ayesha.silva96@example.com. This is urgent.,Billing,Billing-1-0
+T1013,My credit card is refused every time I try to pay. My name is Sofia Perera.,Billing,Billing-5-2
+T1014,"Hi, The driver left my parcel in the rain and the box is damaged. Also, do you have any new products? This is urgent.",Delivery,Delivery-2-4
+T1015,"Dear support, Can you correct the tax on my bill? Please help.",Billing,Billing-3-3
+T1016,"The driver says I was not home but I was here all day. Priya Perera, priya.perera98@example.com, +1 202 555 0187 This is urgent.",Delivery,Delivery-7-2
+T1017,Can you recommend a speaker for my daughter? Thanks.,General enquiry,General enquiry-4-3
+T1018,"Hello, My tablet screen is frozen and does not respond. Sofia Silva, sofia.silva99@example.com, +1 202 555 0157",Technical issue,Technical issue-4-2
+T1019,"Good morning, Can I buy a longer warranty for the keyboard? Please help.",General enquiry,General enquiry-3-3
+T1020,"Dear support, My account still uses my old email and I can't sign in. By the way, are you open this weekend? My name is Meera Brown. Can someone look into this?",Account access,Account access-6-4
+T1021,"Dear support, The driver delivered my package to someone else.",Delivery,Delivery-3-3
+T1022,"Dear support, The driver delivered my package to someone else. Also, logging in took me a few tries. My name is Priya Brown. Thanks.",Delivery,Delivery-3-3
+T1023,"Hi, The tracking number does not work. Thanks.",Delivery,Delivery-1-1
+T1024,"Hello, The keyboard does not start any more. I have contacted you before about this.",Technical issue,Technical issue-2-1
+T1025,"Dear support, The wifi connection on the keyboard keeps dropping. Can someone look into this?",Technical issue,Technical issue-3-4
+T1026,"Hi, I can't pair the camera with my phone over bluetooth. I have contacted you before about this.",Technical issue,Technical issue-3-3
+T1027,"Dear support, I ordered a smart watch and the package has something else. Thanks.",Delivery,Delivery-4-3
+T1028,"Hi, Pressing the power button on my keyboard does nothing. Priya Kumar, priya.kumar39@example.com, +1 202 555 0110",Technical issue,Technical issue-2-3
+T1029,"Good morning, You sent me a different product from the one I ordered. Thanks.",Delivery,Delivery-4-1
+T1030,"Dear support, The tracking number does not work. Please help.",Delivery,Delivery-1-1
+T1031,"Good morning, The verification code is not sent to my phone. You can reach me at kasun.bandara91@example.com. Thanks.",Account access,Account access-4-0
+T1032,"Hi, Is there a two year warranty on your products? By the way, your website had an error yesterday. Call me on +1 202 555 0188. Please help.",General enquiry,General enquiry-3-4
+T1033,"Hi, I need an invoice for order 4986. By the way, the courier was hard to reach. My name is Kasun Silva. I have contacted you before about this.",Billing,Billing-4-0
+T1034,"Hi, Stop charging my card, I cancelled last month. Please help.",Billing,Billing-2-3
+T1035,"Hello, What are your opening hours? You can reach me at tharindu.bandara21@example.com. Please help.",General enquiry,General enquiry-0-0
+T1036,"Hi, I would like to give feedback about your staff. You can reach me at daniel.fernando21@example.com. This is urgent.",General enquiry,General enquiry-7-3
+T1037,"Hi, Pressing the power button on my headset does nothing. Can someone look into this?",Technical issue,Technical issue-2-3
+T1038,"Good morning, Since the update the app crashes on my phone. Please help.",Technical issue,Technical issue-0-3
+T1039,"Hi, My bank statement shows a duplicate charge of $120.08. My name is Priya Perera. Thanks.",Billing,Billing-0-3
+T1040,The screen freezes when I upload a photo. Thanks.,Technical issue,Technical issue-4-0
+T1041,"Dear support, I have lost my password and can't log in. Please help.",Account access,Account access-0-4
+T1042,"Hello, The page will not load and shows an error. Please help.",Technical issue,Technical issue-1-3
+T1043,"Hello, The invoice total is wrong. By the way, your website had an error yesterday. Thanks.",Billing,Billing-3-0
+T1044,"Dear support, I need to change the email address I use to log in. I also have a small question about my last payment. Call me on +1 202 555 0115. This is urgent.",Account access,Account access-6-0
+T1045,"Good morning, It says my account is locked for security reasons. Call me on +1 202 555 0124.",Account access,Account access-2-3
+T1046,"Hi, Please refund the $221.35 you took last week. Tharindu Fernando, tharindu.fernando95@example.com, +1 202 555 0156 I have contacted you before about this.",Billing,Billing-1-0
+T1047,"Good morning, What are your opening hours? Also, the bill looked a bit high. Call me on +1 202 555 0118. This is urgent.",General enquiry,General enquiry-0-0
+T1048,"Dear support, What is your returns policy? Nimal Lopez, nimal.lopez77@example.com, +1 202 555 0196 Please help.",General enquiry,General enquiry-6-0
+T1049,"Hello, Payment for order 6781 was rejected by the bank.",Billing,Billing-5-3
+T1050,"Hello, Charging the camera does not work. Also, the bill looked a bit high. Thanks.",Technical issue,Technical issue-7-3
+T1051,"The login code you text me is always rejected. Ayesha Bandara, ayesha.bandara51@example.com, +1 202 555 0124 This is urgent.",Account access,Account access-4-2
+T1052,"Hello, Something is missing from the box I received.",Delivery,Delivery-5-3
+T1053,"Good morning, Can I get a VAT invoice for the speaker? I have contacted you before about this.",Billing,Billing-4-2
+T1054,"Dear support, Someone else has logged in to my account. By the way, the courier was hard to reach. Call me on +1 202 555 0114. Please help.",Account access,Account access-5-0
+T1055,"Hello, Where is my order? It was due on Monday. Nimal Jayasuriya, nimal.jayasuriya27@example.com, +1 202 555 0131 Please help.",Delivery,Delivery-0-3
+T1056,"Dear support, When is your next sale? I have contacted you before about this.",General enquiry,General enquiry-5-2
+T1057,"Hi, You did not take the discount off my payment. Also, the app has been a bit slow. Can someone look into this?",Billing,Billing-6-4
+T1058,"Dear support, Order 3890 is marked as delivered but it is not here. This is urgent.",Delivery,Delivery-3-1
+T1059,I ordered a keyboard and the package has something else. Please help.,Delivery,Delivery-4-3
+T1060,There is no tracking update for my package. Thanks.,Delivery,Delivery-1-4
+T1061,"Hi, You took the money for order 6310 two times. This is urgent.",Billing,Billing-0-2
+T1062,"Hi, Are you hiring at the moment?",General enquiry,General enquiry-7-1
+T1063,"Hi, The courier missed the delivery slot. Also, do you have any new products? Call me on +1 202 555 0145. Can someone look into this?",Delivery,Delivery-7-0
+T1064,"Good morning, Why was I charged a fee of $72.11? Can someone look into this?",Billing,Billing-7-3
+T1065,"Is the smart watch still available? By the way, your website had an error yesterday. You can reach me at nimal.nazeer45@example.com. This is urgent.",General enquiry,General enquiry-2-3
+T1066,"Good morning, I would like to give feedback about your staff. Tharindu Brown, tharindu.brown73@example.com, +1 202 555 0150 Please help.",General enquiry,General enquiry-7-3
+T1067,"Hi, Is your shop open during the holidays? By the way, the courier was hard to reach. Tharindu Brown, tharindu.brown16@example.com, +1 202 555 0115 Thanks.",General enquiry,General enquiry-0-3
+T1068,"Hi, The delivery is 14 days late.",Delivery,Delivery-0-2
+T1069,"Dear support, Is the headset still available? By the way, your website had an error yesterday. My name is Tharindu Rajan. Thanks.",General enquiry,General enquiry-2-3
+T1070,"Good morning, The discount code did not reduce the price.",Billing,Billing-6-0
+T1071,"Dear support, The sound stopped working after the update. My name is Meera Lopez. This is urgent.",Technical issue,Technical issue-6-1
+T1072,"The software update failed. Also, the last parcel came a little late. My name is Nimal Fernando. I have contacted you before about this.",Technical issue,Technical issue-5-0
+T1073,"Hi, You sent me a different product from the one I ordered. I have contacted you before about this.",Delivery,Delivery-4-1
+T1074,"Good morning, There is a sign in from another country on my account. You can reach me at nimal.perera76@example.com. This is urgent.",Account access,Account access-5-3
+T1075,"Dear support, The delivery is 9 days late. I have contacted you before about this.",Delivery,Delivery-0-2
+T1076,"Hello, Where is your nearest shop? This is urgent.",General enquiry,General enquiry-1-1
+T1077,"Hello, Your app closes by itself every few minutes. You can reach me at meera.rajan52@example.com. Thanks.",Technical issue,Technical issue-0-1
+T1078,The sound stopped working after the update. I also have a small question about my last payment. Call me on +1 202 555 0168.,Technical issue,Technical issue-6-1
+T1079,"Hi, Bluetooth keeps disconnecting from my tablet. Please help.",Technical issue,Technical issue-3-0
+T1080,"Dear support, Your app closes by itself every few minutes. Also, the last parcel came a little late. This is urgent.",Technical issue,Technical issue-0-1
+T1081,"Dear support, Does the smart watch come with a warranty? This is urgent.",General enquiry,General enquiry-3-1
+T1082,"Hello, Will the camera be back in stock soon? Also, the bill looked a bit high. My name is Ayesha Brown. I have contacted you before about this.",General enquiry,General enquiry-2-2
+T1083,"Good morning, The wifi connection on the camera keeps dropping.",Technical issue,Technical issue-3-4
+T1084,"Hi, I paid full price although I had a discount code. You can reach me at meera.bandara68@example.com. I have contacted you before about this.",Billing,Billing-6-1
+T1085,"The mobile app keeps crashing on the settings page. Nimal Kumar, nimal.kumar70@example.com, +1 202 555 0127 Please help.",Technical issue,Technical issue-0-2
+T1086,"Good morning, Do you have any offers on the camera? I have contacted you before about this.",General enquiry,General enquiry-5-1
+T1087,"Hello, There is no sound from my speaker.",Technical issue,Technical issue-6-0
+T1088,"Hi, I can't install the new version of the app. You can reach me at tharindu.lopez70@example.com. Can someone look into this?",Technical issue,Technical issue-5-2
+T1089,"Hello, Order 4345 is marked as delivered but it is not here. Thanks.",Delivery,Delivery-3-1
+T1090,"Hello, I ordered two items and only one arrived. Also, the bill looked a bit high. Call me on +1 202 555 0177. Thanks.",Delivery,Delivery-5-4
+T1091,"Hi, The order is going to my old address. Call me on +1 202 555 0107.",Delivery,Delivery-6-2
+T1092,My bill says $144.21 but I agreed to a lower price. You can reach me at fathima.silva60@example.com. Thanks.,Billing,Billing-3-1
+T1093,"There is no tracking update for my package. Fathima Bandara, fathima.bandara89@example.com, +1 202 555 0161 Can someone look into this?",Delivery,Delivery-1-4
+T1094,Is the newer speaker model better? Thanks.,General enquiry,General enquiry-4-4
+T1095,"Good morning, I moved house, please send the parcel to my new address.",Delivery,Delivery-6-1
+T1096,"When will I get my money back for the speaker I returned? Tharindu Brown, tharindu.brown42@example.com, +1 202 555 0127 This is urgent.",Billing,Billing-1-3
+T1097,"Good morning, I can't track order 1132, the number is not valid. Also, the app has been a bit slow. My name is Priya Rajan. This is urgent.",Delivery,Delivery-1-3
+T1098,"Hello, The mobile app keeps crashing on the settings page. You can reach me at nimal.nazeer2@example.com. Thanks.",Technical issue,Technical issue-0-2
+T1099,"Can I change the delivery address for order 4120? By the way, I should update my password soon. Thanks.",Delivery,Delivery-6-0
+T1100,"Good morning, I get an error message on every page of your site. My name is Nimal Nazeer. This is urgent.",Technical issue,Technical issue-1-1
+T1101,"Hello, You promised a refund but nothing has been paid to my card.",Billing,Billing-1-4
+T1102,"Hello, I am still waiting for my parcel. Can someone look into this?",Delivery,Delivery-0-1
+T1103,"Hi, Videos in the app play without sound. By the way, I should update my password soon. My name is Ruwan Kumar. Can someone look into this?",Technical issue,Technical issue-6-4
+T1104,"Good morning, The battery is empty after a few minutes of use. I have contacted you before about this.",Technical issue,Technical issue-7-4
+T1105,"Good morning, I was locked out after too many login attempts. This is urgent.",Account access,Account access-2-2
+T1106,The wrong colour arrived in my delivery. You can reach me at tharindu.jayasuriya49@example.com. Can someone look into this?,Delivery,Delivery-4-4
+T1107,"Hi, Bluetooth keeps disconnecting from my keyboard. By the way, are you open this weekend? Tharindu Silva, tharindu.silva37@example.com, +1 202 555 0103 Please help.",Technical issue,Technical issue-3-0
+T1108,"Hello, I lost my phone and can't get the verification code. By the way, the courier was hard to reach. You can reach me at meera.rajan4@example.com. This is urgent.",Account access,Account access-4-3
+T1109,"Hello, My camera has not worked properly since the last update. Sofia Silva, sofia.silva30@example.com, +1 202 555 0148 Thanks.",Technical issue,Technical issue-5-3
+T1110,"Good morning, The sound stopped working after the update.",Technical issue,Technical issue-6-1
+T1111,Charging the smart watch does not work. My name is Priya Kumar. This is urgent.,Technical issue,Technical issue-7-3
+T1112,"Hi, I got a login alert that was not me, please secure my account. Call me on +1 202 555 0122.",Account access,Account access-5-2
+T1113,"Hello, How do I update the email on my account? This is urgent.",Account access,Account access-6-1
+T1114,I can't find the receipt for the $269.15 I paid. You can reach me at ruwan.fernando56@example.com. Can someone look into this?,Billing,Billing-4-3
+T1115,"Hi, My profile has disappeared and I can't sign in. By the way, your website had an error yesterday. Tharindu Kumar, tharindu.kumar98@example.com, +1 202 555 0164",Account access,Account access-7-3
+T1116,"Hello, Is the newer tablet model better? Also, the last parcel came a little late. Please help.",General enquiry,General enquiry-4-4
+T1117,"Good morning, Since the update the app crashes on my phone. Call me on +1 202 555 0173.",Technical issue,Technical issue-0-3
+T1118,"Stop charging my card, I cancelled last month.",Billing,Billing-2-3
+T1119,"Good morning, Which keyboard is best for travel? Please help.",General enquiry,General enquiry-4-2
+T1120,"Good morning, When will I get my money back for the speaker I returned? My name is Ruwan Perera.",Billing,Billing-1-3
+T1121,"Good morning, You did not take the discount off my payment. I have contacted you before about this.",Billing,Billing-6-4
+T1122,"Dear support, The app freezes and I have to restart my phone. By the way, the courier was hard to reach. This is urgent.",Technical issue,Technical issue-4-1
+T1123,"Hi, Someone else has logged in to my account. By the way, your website had an error yesterday. This is urgent.",Account access,Account access-5-0
+T1124,"Dear support, There is no sound from my smart watch. Please help.",Technical issue,Technical issue-6-0
+T1125,My headset will not turn on. Call me on +1 202 555 0149. Thanks.,Technical issue,Technical issue-2-0
+T1126,"The page freezes at checkout and the button does not work. Also, the last parcel came a little late. I have contacted you before about this.",Technical issue,Technical issue-4-4
+T1127,"Good morning, The tablet is dead even after charging it.",Technical issue,Technical issue-2-2
+T1128,"Dear support, I am still waiting for my parcel. I also have a small question about my last payment. Can someone look into this?",Delivery,Delivery-0-1
+T1129,"Hi, My smart watch has not worked properly since the last update. Call me on +1 202 555 0121. Thanks.",Technical issue,Technical issue-5-3
+T1130,"Hello, Nobody came on the delivery day. You can reach me at meera.silva81@example.com. Thanks.",Delivery,Delivery-7-1
+T1131,"Good morning, What is the difference between the two speaker models? My name is Nimal Perera. I have contacted you before about this.",General enquiry,General enquiry-4-1
+T1132,"Dear support, How do I update the email on my account? By the way, are you open this weekend? You can reach me at nimal.perera83@example.com.",Account access,Account access-6-1
+T1133,The headset battery does not charge any more. I also have a small question about my last payment. This is urgent.,Technical issue,Technical issue-7-1
+T1134,"Dear support, I would like to give feedback about your staff. Please help.",General enquiry,General enquiry-7-3
+T1135,"Hi, The headset does not start any more. Call me on +1 202 555 0162. Thanks.",Technical issue,Technical issue-2-1
+T1136,"Hi, One item is missing from my parcel. I have contacted you before about this.",Delivery,Delivery-5-0
+T1137,"Dear support, I need to change the email address I use to log in. Call me on +1 202 555 0133.",Account access,Account access-6-0
+T1138,"Dear support, The camera battery does not charge any more. I also have a small question about my last payment. You can reach me at tharindu.rajan47@example.com. Please help.",Technical issue,Technical issue-7-1
+T1139,You took the money for order 4295 two times. Can someone look into this?,Billing,Billing-0-2
+T1140,I am still waiting for my refund of $19.14. Please help.,Billing,Billing-1-1
+T1141,"Hi, The package was open and wet on arrival. Call me on +1 202 555 0199. Can someone look into this?",Delivery,Delivery-2-3
+T1142,"Good morning, You took the money for order 9317 two times. I have contacted you before about this.",Billing,Billing-0-2
+T1143,"Good morning, The verification code is not sent to my phone.",Account access,Account access-4-0
+T1144,"Good morning, My parcel was delivered to the wrong house. Please help.",Delivery,Delivery-3-2
+T1145,"Dear support, The refund for order 4501 has not reached my bank. You can reach me at sofia.nazeer12@example.com.",Billing,Billing-1-2
+T1146,The package arrived without the speaker. This is urgent.,Delivery,Delivery-5-2
+T1147,"Hello, Which camera do you recommend for a beginner? Also, the last parcel came a little late. My name is Sofia Rajan. Can someone look into this?",General enquiry,General enquiry-4-0
+T1148,Please deliver order 5907 to my office address. Please help.,Delivery,Delivery-6-4
+T1149,"My account was suspended and I don't know why. Also, the bill looked a bit high. Can someone look into this?",Account access,Account access-7-0
+T1150,"Hi, My smart watch screen is frozen and does not respond. My name is Tharindu Lopez. Can someone look into this?",Technical issue,Technical issue-4-2
+T1151,"Hello, Can I exchange the speaker for another model? This is urgent.",General enquiry,General enquiry-6-4
+T1152,"Good morning, I can't access the old email linked to my account. This is urgent.",Account access,Account access-6-2
+T1153,"Hi, The smart watch does not start any more. Thanks.",Technical issue,Technical issue-2-1
+T1154,"Dear support, Please deliver order 2369 to my office address. You can reach me at ayesha.rajan47@example.com. Please help.",Delivery,Delivery-6-4
+T1155,Can the courier deliver on another day? Please help.,Delivery,Delivery-7-3
+T1156,"Dear support, I typed the wrong password and now my account is blocked. You can reach me at fathima.perera34@example.com. Can someone look into this?",Account access,Account access-2-4
+T1157,The package arrived without the camera. My name is Fathima Fernando. Can someone look into this?,Delivery,Delivery-5-2
+T1158,"Hi, My company needs a copy of the bill for order 6447.",Billing,Billing-4-4
+T1159,"Hello, The software update failed. By the way, I should update my password soon. Thanks.",Technical issue,Technical issue-5-0
+T1160,Who can I speak to about working with your company? You can reach me at fathima.kumar96@example.com. This is urgent.,General enquiry,General enquiry-7-4
+T1161,I tried two cards and both payments failed. I have contacted you before about this.,Billing,Billing-5-4
+T1162,"Hello, How long is the warranty on the camera? By the way, your website had an error yesterday. Call me on +1 202 555 0135. This is urgent.",General enquiry,General enquiry-3-0
+T1163,"Hi, My speaker stopped working and will not switch on. I have contacted you before about this.",Technical issue,Technical issue-2-4
+T1164,"Hi, What is the difference between the two tablet models? By the way, your website had an error yesterday. Thanks.",General enquiry,General enquiry-4-1
+T1165,"Hi, Why was I charged a fee of $50.45? Can someone look into this?",Billing,Billing-7-3
+T1166,"Hi, What is your returns policy? Meera Perera, meera.perera63@example.com, +1 202 555 0183 Can someone look into this?",General enquiry,General enquiry-6-0
+T1167,"Dear support, I paid full price although I had a discount code. My name is Ayesha Lopez. Thanks.",Billing,Billing-6-1
+T1168,"Dear support, Can I return a camera if I don't like it? My name is Fathima Kumar. Thanks.",General enquiry,General enquiry-6-2
+T1169,"Hi, My card payment was declined. By the way, are you open this weekend?",Billing,Billing-5-0
+T1170,"Hello, Can I get a VAT invoice for the headset? I have contacted you before about this.",Billing,Billing-4-2
+T1171,"Good morning, Please change the phone number for my account login. You can reach me at kasun.nazeer95@example.com. I have contacted you before about this.",Account access,Account access-6-3
+T1172,"Hi, The login page rejects my username and password. Also, the last parcel came a little late. My name is Kasun Lopez. Can someone look into this?",Account access,Account access-3-1
+T1173,"Good morning, Is there a store where I can see the keyboard? Please help.",General enquiry,General enquiry-1-2
+T1174,"Dear support, Can you recommend a speaker for my daughter? Call me on +1 202 555 0141. I have contacted you before about this.",General enquiry,General enquiry-4-3
+T1175,"Dear support, How do I update the email on my account? Please help.",Account access,Account access-6-1
+T1176,"Good morning, Will the smart watch be back in stock soon? You can reach me at fathima.nazeer80@example.com. Please help.",General enquiry,General enquiry-2-2
+T1177,"Good morning, I cancelled my subscription and you still took a payment.",Billing,Billing-2-0
+T1178,I ordered two items and only one arrived.,Delivery,Delivery-5-4
+T1179,Do you accept returns in the store? You can reach me at tharindu.bandara96@example.com. Can someone look into this?,General enquiry,General enquiry-6-3
+T1180,"Hi, Please refund the $43.88 you took last week. Also, the last parcel came a little late. Call me on +1 202 555 0105. Thanks.",Billing,Billing-1-0
+T1181,Tracking says my parcel is still in the warehouse. My name is Priya Silva. I have contacted you before about this.,Delivery,Delivery-1-2
+T1182,"Good morning, Do you have more of the camera in stock? Call me on +1 202 555 0149. I have contacted you before about this.",General enquiry,General enquiry-2-4
+T1183,"Dear support, I need an invoice for order 1693. I have contacted you before about this.",Billing,Billing-4-0
+T1184,"Hello, Which camera do you recommend for a beginner? This is urgent.",General enquiry,General enquiry-4-0
+T1185,"Hello, My bill says $25.39 but I agreed to a lower price. Please help.",Billing,Billing-3-1
+T1186,"Good morning, Where is your nearest shop? By the way, I should update my password soon. My name is Nimal Kumar. Thanks.",General enquiry,General enquiry-1-1
+T1187,"Good morning, The courier says my order was delivered but I have nothing.",Delivery,Delivery-3-0
+T1188,"One item is missing from my parcel. Also, the app has been a bit slow. Call me on +1 202 555 0192.",Delivery,Delivery-5-0
+T1189,I received the wrong item. I have contacted you before about this.,Delivery,Delivery-4-0
+T1190,"Hello, The app crashes when I open it. Ayesha Kumar, ayesha.kumar93@example.com, +1 202 555 0189 This is urgent.",Technical issue,Technical issue-0-0
+T1191,"Dear support, Your website is broken, the page goes white. Thanks.",Technical issue,Technical issue-1-2
+T1192,"The refund for order 9270 has not reached my bank. Tharindu Rajan, tharindu.rajan82@example.com, +1 202 555 0135",Billing,Billing-1-2
+T1193,"Hi, The password reset link says it has expired. Kasun Rajan, kasun.rajan43@example.com, +1 202 555 0143 Can someone look into this?",Account access,Account access-1-2
+T1194,"Hi, The reset link in the email does not open. Call me on +1 202 555 0198. Please help.",Account access,Account access-1-3
+T1195,"Dear support, I can't install the new version of the app. Daniel Nazeer, daniel.nazeer45@example.com, +1 202 555 0162 I have contacted you before about this.",Technical issue,Technical issue-5-2
+T1196,"Dear support, Please change the phone number for my account login. Call me on +1 202 555 0163.",Account access,Account access-6-3
+T1197,"Where is my order? It was due on Monday. Kasun Brown, kasun.brown42@example.com, +1 202 555 0133 Please help.",Delivery,Delivery-0-3
+T1198,"Good morning, The driver says I was not home but I was here all day. You can reach me at nimal.lopez83@example.com.",Delivery,Delivery-7-2
+T1199,My tablet gets very hot and the battery dies. I have contacted you before about this.,Technical issue,Technical issue-7-2
+T1200,"Good morning, I waited all day and the driver never came with my parcel. Can someone look into this?",Delivery,Delivery-7-4
