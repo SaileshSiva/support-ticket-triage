@@ -1,5 +1,7 @@
 scikit-learn==1.4.2
 numpy==1.26.4
-pandas==2.2.3
+pandas==2.3.3
 joblib==1.4.2
 pytest==8.3.4
+sagemaker==2.257.10
+boto3[crt]==1.45.10

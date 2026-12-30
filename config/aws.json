@@ -1,0 +1,7 @@
+{
+  "region": "us-east-1",
+  "bucket": "support-ticket-triage-sagemaker-4827",
+  "role_name": "support-ticket-triage-sagemaker-role",
+  "pipeline_name": "support-ticket-triage",
+  "model_group": "support-ticket-triage"
+}

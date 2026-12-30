@@ -2,6 +2,7 @@
 import argparse
 import json
 import math
+import tarfile
 from pathlib import Path
 
 import joblib
@@ -33,7 +34,12 @@ if __name__ == "__main__":
     parser.add_argument("--output-dir", default="build/evaluation")
     args = parser.parse_args()
 
-    metrics = evaluate(joblib.load(Path(args.model_dir) / "model.joblib"), pd.read_csv(args.test))
+    model_dir = Path(args.model_dir)
+    # SageMaker delivers the trained model as an archive.
+    if (model_dir / "model.tar.gz").exists():
+        with tarfile.open(model_dir / "model.tar.gz") as archive:
+            archive.extractall(model_dir)
+    metrics = evaluate(joblib.load(model_dir / "model.joblib"), pd.read_csv(args.test))
     output = Path(args.output_dir)
     output.mkdir(parents=True, exist_ok=True)
     (output / "metrics.json").write_text(json.dumps(metrics, indent=2))
