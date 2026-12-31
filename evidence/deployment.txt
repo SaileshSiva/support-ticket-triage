@@ -1,0 +1,22 @@
+Deployment of model version 1 with the "Deploy model" workflow, 31 December 2026
+
+Run 1: failed (commit 569754e)
+https://github.com/SaileshSiva/support-ticket-triage/actions/runs/52904898586
+  Tests, AWS sign-in and the approval check passed.
+  The endpoint ended with status Failed, so nothing went live.
+  Container log (Amazon CloudWatch): ModuleNotFoundError: No module named 'inference'
+  Change: deploy.py now sets PYTHONPATH to the model's code folder (commit 21e64c8).
+
+Run 2: succeeded (commit 2bc2845)
+https://github.com/SaileshSiva/support-ticket-triage/actions/runs/52906937010
+  Deploying version 1. This takes a few minutes.
+  LIVE: version 1 on endpoint support-ticket-triage
+
+Access check in run 2:
+  Signed request: accepted
+    Ticket: I was charged twice, please refund my card.
+    Prediction: {"category": "Billing", "confidence": 0.9381}
+    Answered by: version-1
+  Unsigned request: refused (HTTP 403, MissingAuthenticationTokenException)
+
+The same check, run from a laptop with python deployment/check_access.py --version 1, gave the same result.
