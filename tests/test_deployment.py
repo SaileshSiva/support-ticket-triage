@@ -40,7 +40,12 @@ def test_first_deployment_creates_the_endpoint():
     deploy(client, CONFIG, "role", 1)
     model = client.create_model.call_args.kwargs
     variant = client.create_endpoint_config.call_args.kwargs["ProductionVariants"][0]
-    assert model["PrimaryContainer"] == {"ModelPackageName": "package-1"}
+    assert model["PrimaryContainer"]["ModelPackageName"] == "package-1"
+    assert model["PrimaryContainer"]["Environment"] == {
+        "PYTHONPATH": "/opt/ml/model/code",
+        "SAGEMAKER_PROGRAM": "inference.py",
+        "SAGEMAKER_SUBMIT_DIRECTORY": "/opt/ml/model/code",
+    }
     assert variant["ModelName"] == model["ModelName"]
     assert variant["VariantName"] == "version-1"
     client.create_endpoint.assert_called_once()

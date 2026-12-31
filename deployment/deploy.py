@@ -8,6 +8,7 @@ from pathlib import Path
 import boto3
 
 ROOT = Path(__file__).resolve().parents[1]
+CODE_DIR = "/opt/ml/model/code"
 
 
 def find_approved_model(client, group, version):
@@ -33,7 +34,18 @@ def deploy(client, config, role, version):
     name = f"{endpoint}-v{version}-{datetime.now(timezone.utc):%Y%m%d%H%M%S}"
 
     client.create_model(
-        ModelName=name, ExecutionRoleArn=role, PrimaryContainer={"ModelPackageName": package_arn}
+        ModelName=name,
+        ExecutionRoleArn=role,
+        PrimaryContainer={
+            "ModelPackageName": package_arn,
+            # The first deployment failed with "No module named 'inference'", so PYTHONPATH adds the code folder.
+            # The other two repeat the pipeline's values in case this replaces the registered settings.
+            "Environment": {
+                "PYTHONPATH": CODE_DIR,
+                "SAGEMAKER_PROGRAM": "inference.py",
+                "SAGEMAKER_SUBMIT_DIRECTORY": CODE_DIR,
+            },
+        },
     )
     client.create_endpoint_config(
         EndpointConfigName=name,
