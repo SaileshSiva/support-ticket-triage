@@ -1,0 +1,6 @@
+{
+  "text_model": "amazon.nova-lite-v1:0",
+  "guardrail_id": "nifx7c0220r8",
+  "guardrail_version": "1",
+  "min_confidence": 0.4
+}
