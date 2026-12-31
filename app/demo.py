@@ -46,5 +46,7 @@ if __name__ == "__main__":
         print("SIMULATED PROBLEM:", args.simulate)
     print("Ticket:", args.ticket)
     print("Masked before Bedrock:", mask(args.ticket))
+    if draft:
+        print("Simulated draft:", draft["reply"])
     result = triage(args.ticket, runtime, bedrock, settings, (lambda *_: draft) if draft else write_draft)
     print(json.dumps(result, indent=2))
