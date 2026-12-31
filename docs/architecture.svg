@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1190 760" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Support ticket triage architecture</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#37474f"/></marker></defs>
+<rect width="1190" height="760" fill="#ffffff"/>
+<text x="20" y="32" text-anchor="start" font-size="17" fill="#37474f" font-weight="bold">1. Train and register</text>
+<rect x="205" y="50" width="940" height="106" rx="10" fill="none" stroke="#e68a00" stroke-dasharray="5 4"/>
+<text x="215" y="68" text-anchor="start" font-size="13" fill="#37474f">SageMaker Pipeline</text>
+<rect x="20" y="80" width="150" height="64" rx="8" fill="#f5f5f5" stroke="#757575" stroke-width="1.5"/>
+<text x="95.0" y="108.0" text-anchor="middle" fill="#212121" font-weight="bold">Synthetic tickets</text>
+<text x="95.0" y="126.0" text-anchor="middle" fill="#212121">tickets.csv</text>
+<rect x="220" y="80" width="150" height="64" rx="8" fill="#fff3e0" stroke="#e68a00" stroke-width="1.5"/>
+<text x="295.0" y="117.0" text-anchor="middle" fill="#212121" font-weight="bold">Prepare data</text>
+<rect x="410" y="80" width="150" height="64" rx="8" fill="#fff3e0" stroke="#e68a00" stroke-width="1.5"/>
+<text x="485.0" y="117.0" text-anchor="middle" fill="#212121" font-weight="bold">Train model</text>
+<rect x="600" y="80" width="150" height="64" rx="8" fill="#fff3e0" stroke="#e68a00" stroke-width="1.5"/>
+<text x="675.0" y="117.0" text-anchor="middle" fill="#212121" font-weight="bold">Evaluate model</text>
+<rect x="790" y="80" width="150" height="64" rx="8" fill="#fff3e0" stroke="#e68a00" stroke-width="1.5"/>
+<text x="865.0" y="108.0" text-anchor="middle" fill="#212121" font-weight="bold">Quality gate</text>
+<text x="865.0" y="126.0" text-anchor="middle" fill="#212121">scores vs minimums</text>
+<rect x="980" y="80" width="150" height="64" rx="8" fill="#fff3e0" stroke="#e68a00" stroke-width="1.5"/>
+<text x="1055.0" y="108.0" text-anchor="middle" fill="#212121" font-weight="bold">Register model</text>
+<text x="1055.0" y="126.0" text-anchor="middle" fill="#212121">new version</text>
+<path d="M170 112 L218 112" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M370 112 L408 112" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M560 112 L598 112" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M750 112 L788 112" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M940 112 L978 112" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="960" y="104" text-anchor="middle" font-size="12" fill="#37474f">pass</text>
+<rect x="790" y="190" width="150" height="52" rx="8" fill="#ffebee" stroke="#d32f2f" stroke-width="1.5"/>
+<text x="865.0" y="212.0" text-anchor="middle" fill="#212121" font-weight="bold">Fail: run stops</text>
+<text x="865.0" y="230.0" text-anchor="middle" fill="#212121">nothing registered</text>
+<path d="M865 144 L865 188" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="20" y="292" text-anchor="start" font-size="17" fill="#37474f" font-weight="bold">2. Approve and deploy</text>
+<rect x="980" y="310" width="150" height="64" rx="8" fill="#fff3e0" stroke="#e68a00" stroke-width="1.5"/>
+<text x="1055.0" y="338.0" text-anchor="middle" fill="#212121" font-weight="bold">Model Registry</text>
+<text x="1055.0" y="356.0" text-anchor="middle" fill="#212121">waits for approval</text>
+<path d="M1055 144 L1055 308" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="740" y="310" width="180" height="64" rx="8" fill="#e8f5e9" stroke="#388e3c" stroke-width="1.5"/>
+<text x="830.0" y="338.0" text-anchor="middle" fill="#212121" font-weight="bold">A person approves</text>
+<text x="830.0" y="356.0" text-anchor="middle" fill="#212121">or rejects the version</text>
+<path d="M978 342 L922 342" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="480" y="310" width="190" height="64" rx="8" fill="#e3f2fd" stroke="#1976d2" stroke-width="1.5"/>
+<text x="575.0" y="338.0" text-anchor="middle" fill="#212121" font-weight="bold">GitHub Actions</text>
+<text x="575.0" y="356.0" text-anchor="middle" fill="#212121">deploy or roll back</text>
+<path d="M738 342 L672 342" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="575" y="392" text-anchor="middle" font-size="12" fill="#37474f">short-lived sign-in (OIDC), approved versions only</text>
+<rect x="220" y="310" width="170" height="72" rx="8" fill="#fff3e0" stroke="#e68a00" stroke-width="1.5"/>
+<text x="305.0" y="333.0" text-anchor="middle" fill="#212121" font-weight="bold">SageMaker endpoint</text>
+<text x="305.0" y="351.0" text-anchor="middle" fill="#212121">serverless, signed</text>
+<text x="305.0" y="369.0" text-anchor="middle" fill="#212121">requests only</text>
+<path d="M478 342 L392 342" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="110" y="452" text-anchor="start" font-size="17" fill="#37474f" font-weight="bold">3. Triage a ticket</text>
+<rect x="20" y="510" width="150" height="64" rx="8" fill="#f5f5f5" stroke="#757575" stroke-width="1.5"/>
+<text x="95.0" y="547.0" text-anchor="middle" fill="#212121" font-weight="bold">Customer ticket</text>
+<rect x="220" y="510" width="150" height="64" rx="8" fill="#e3f2fd" stroke="#1976d2" stroke-width="1.5"/>
+<text x="295.0" y="538.0" text-anchor="middle" fill="#212121" font-weight="bold">Mask personal</text>
+<text x="295.0" y="556.0" text-anchor="middle" fill="#212121">details in code</text>
+<rect x="410" y="510" width="150" height="64" rx="8" fill="#fff3e0" stroke="#e68a00" stroke-width="1.5"/>
+<text x="485.0" y="538.0" text-anchor="middle" fill="#212121" font-weight="bold">Bedrock Guardrail</text>
+<text x="485.0" y="556.0" text-anchor="middle" fill="#212121">checks the ticket</text>
+<rect x="600" y="510" width="150" height="64" rx="8" fill="#fff3e0" stroke="#e68a00" stroke-width="1.5"/>
+<text x="675.0" y="538.0" text-anchor="middle" fill="#212121" font-weight="bold">Amazon Nova Lite</text>
+<text x="675.0" y="556.0" text-anchor="middle" fill="#212121">summary and reply</text>
+<rect x="790" y="510" width="150" height="64" rx="8" fill="#e3f2fd" stroke="#1976d2" stroke-width="1.5"/>
+<text x="865.0" y="538.0" text-anchor="middle" fill="#212121" font-weight="bold">Validate the draft</text>
+<text x="865.0" y="556.0" text-anchor="middle" fill="#212121">format, promises, links</text>
+<rect x="980" y="510" width="150" height="64" rx="8" fill="#fff3e0" stroke="#e68a00" stroke-width="1.5"/>
+<text x="1055.0" y="538.0" text-anchor="middle" fill="#212121" font-weight="bold">Bedrock Guardrail</text>
+<text x="1055.0" y="556.0" text-anchor="middle" fill="#212121">checks the draft</text>
+<path d="M170 542 L218 542" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M370 542 L408 542" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M560 542 L598 542" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M750 542 L788 542" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M940 542 L978 542" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M95 510 L95 346 L218 346" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="101" y="400" text-anchor="start" font-size="13" fill="#37474f">original text</text>
+<path d="M350 382 L350 478 L675 478 L675 508" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="500" y="472" text-anchor="middle" font-size="12" fill="#37474f">category, or none if unsure or unavailable</text>
+<rect x="410" y="660" width="720" height="60" rx="8" fill="#e8f5e9" stroke="#388e3c" stroke-width="1.5"/>
+<text x="770.0" y="686.0" text-anchor="middle" fill="#212121" font-weight="bold">Support agent</text>
+<text x="770.0" y="704.0" text-anchor="middle" fill="#212121">checks the category and draft before replying</text>
+<path d="M390 478 L390 690 L408 690" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="382" y="622" text-anchor="end" font-size="13" fill="#37474f">category</text>
+<path d="M1100 574 L1100 658" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="1092" y="622" text-anchor="end" font-size="13" fill="#37474f">safe draft</text>
+<path d="M1005 574 L1005 658" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<path d="M485 574 L485 658" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<path d="M675 574 L675 658" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<path d="M865 574 L865 658" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<text x="770" y="612" text-anchor="middle" font-size="12" fill="#37474f">blocked, invalid or</text>
+<text x="770" y="628" text-anchor="middle" font-size="12" fill="#37474f">unavailable: agent writes it</text>
+<rect x="20" y="664" width="16" height="14" rx="3" fill="#fff3e0" stroke="#e68a00"/>
+<text x="44" y="676" text-anchor="start" font-size="12" fill="#37474f">AWS service</text>
+<rect x="20" y="686" width="16" height="14" rx="3" fill="#e3f2fd" stroke="#1976d2"/>
+<text x="44" y="698" text-anchor="start" font-size="12" fill="#37474f">Code in this repository</text>
+<rect x="20" y="708" width="16" height="14" rx="3" fill="#e8f5e9" stroke="#388e3c"/>
+<text x="44" y="720" text-anchor="start" font-size="12" fill="#37474f">Person</text>
+</svg>
