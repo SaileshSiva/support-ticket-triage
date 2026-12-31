@@ -2,7 +2,7 @@ import io
 from unittest.mock import MagicMock
 
 import pytest
-from botocore.exceptions import ClientError
+from botocore.exceptions import ClientError, WaiterError
 
 from deployment.check_access import check_signed, check_unsigned
 from deployment.deploy import deploy
@@ -21,7 +21,9 @@ def sagemaker_client(status="Approved", endpoints=(), endpoint_status="InService
 
     def describe_endpoint(EndpointName):
         new = client.create_endpoint_config.call_args.kwargs["EndpointConfigName"]
-        return {"EndpointConfigName": new if update_works else "previous"}
+        if update_works:
+            return {"EndpointConfigName": new}
+        return {"EndpointConfigName": "previous", "FailureReason": "model process exited"}
 
     client.describe_endpoint.side_effect = describe_endpoint
     return client
@@ -66,8 +68,17 @@ def test_failed_endpoint_must_be_deleted_first():
     client.create_model.assert_not_called()
 
 
+def test_startup_failure_shows_the_reason():
+    client = sagemaker_client()
+    client.get_waiter.return_value.wait.side_effect = WaiterError("EndpointInService", "failed", {})
+    client.describe_endpoint.side_effect = None
+    client.describe_endpoint.return_value = {"EndpointStatus": "Failed", "FailureReason": "model process exited"}
+    with pytest.raises(SystemExit, match="model process exited"):
+        deploy(client, CONFIG, "role", 1)
+
+
 def test_failed_update_is_reported():
-    with pytest.raises(SystemExit, match="previous model is still live"):
+    with pytest.raises(SystemExit, match="previous model is still live: model process exited"):
         deploy(sagemaker_client(endpoints=["tickets"], update_works=False), CONFIG, "role", 1)
 
 

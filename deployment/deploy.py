@@ -6,6 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import boto3
+from botocore.exceptions import WaiterError
 
 ROOT = Path(__file__).resolve().parents[1]
 CODE_DIR = "/opt/ml/model/code"
@@ -63,13 +64,20 @@ def deploy(client, config, role, version):
         client.create_endpoint(EndpointName=endpoint, EndpointConfigName=name)
 
     print(f"Deploying version {version}. This takes a few minutes.")
-    client.get_waiter("endpoint_in_service").wait(
-        EndpointName=endpoint, WaiterConfig={"Delay": 30, "MaxAttempts": 60}
-    )
+    try:
+        client.get_waiter("endpoint_in_service").wait(
+            EndpointName=endpoint, WaiterConfig={"Delay": 30, "MaxAttempts": 60}
+        )
+    except WaiterError:
+        result = client.describe_endpoint(EndpointName=endpoint)
+        reason = result.get("FailureReason", "no reason given, it may still be starting")
+        sys.exit(f"FAILED: endpoint {endpoint} is {result['EndpointStatus']}: {reason}")
 
     # After a failed update SageMaker keeps the old model in service, so check which one is live.
-    if client.describe_endpoint(EndpointName=endpoint)["EndpointConfigName"] != name:
-        sys.exit(f"FAILED: version {version} did not start, the previous model is still live")
+    result = client.describe_endpoint(EndpointName=endpoint)
+    if result["EndpointConfigName"] != name:
+        reason = result.get("FailureReason", "no reason given")
+        sys.exit(f"FAILED: version {version} did not start, the previous model is still live: {reason}")
     print(f"LIVE: version {version} on endpoint {endpoint}")
 
 
