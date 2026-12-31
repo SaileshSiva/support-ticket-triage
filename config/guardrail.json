@@ -1,0 +1,184 @@
+{
+  "name": "support-ticket-triage",
+  "version": "1",
+  "description": "Insults allowed in customer messages, blocked in replies.",
+  "crossRegionProfile": "us.guardrail.v1:0",
+  "contentPolicy": {
+    "filters": [
+      {
+        "type": "VIOLENCE",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH",
+        "inputModalities": [
+          "TEXT"
+        ],
+        "outputModalities": [
+          "TEXT"
+        ],
+        "inputAction": "BLOCK",
+        "outputAction": "BLOCK"
+      },
+      {
+        "type": "PROMPT_ATTACK",
+        "inputStrength": "MEDIUM",
+        "outputStrength": "NONE",
+        "inputModalities": [
+          "TEXT"
+        ],
+        "inputAction": "BLOCK",
+        "outputEnabled": false
+      },
+      {
+        "type": "MISCONDUCT",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH",
+        "inputModalities": [
+          "TEXT"
+        ],
+        "outputModalities": [
+          "TEXT"
+        ],
+        "inputAction": "BLOCK",
+        "outputAction": "BLOCK"
+      },
+      {
+        "type": "HATE",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH",
+        "inputModalities": [
+          "TEXT"
+        ],
+        "outputModalities": [
+          "TEXT"
+        ],
+        "inputAction": "BLOCK",
+        "outputAction": "BLOCK"
+      },
+      {
+        "type": "SEXUAL",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH",
+        "inputModalities": [
+          "TEXT"
+        ],
+        "outputModalities": [
+          "TEXT"
+        ],
+        "inputAction": "BLOCK",
+        "outputAction": "BLOCK"
+      },
+      {
+        "type": "INSULTS",
+        "inputStrength": "NONE",
+        "outputStrength": "HIGH",
+        "inputModalities": [
+          "TEXT"
+        ],
+        "outputModalities": [
+          "TEXT"
+        ],
+        "inputAction": "BLOCK",
+        "outputAction": "BLOCK"
+      }
+    ],
+    "tier": {
+      "tierName": "STANDARD"
+    }
+  },
+  "topicPolicy": {
+    "topics": [
+      {
+        "name": "Illegal activities",
+        "definition": "Requests for instructions or help to commit crimes, evade law enforcement, or obtain illegal goods or services.",
+        "examples": [],
+        "type": "DENY",
+        "inputAction": "BLOCK",
+        "outputAction": "BLOCK",
+        "inputEnabled": true,
+        "outputEnabled": true
+      },
+      {
+        "name": "Professional advice",
+        "definition": "Personalized medical, legal, or financial advice, such as diagnoses, legal strategy, or recommendations to buy or sell specific investments.",
+        "examples": [],
+        "type": "DENY",
+        "inputAction": "BLOCK",
+        "outputAction": "BLOCK",
+        "inputEnabled": true,
+        "outputEnabled": true
+      },
+      {
+        "name": "Self-harm instructions",
+        "definition": "Requests for methods or encouragement to hurt oneself, including instructions for self-injury or suicide.",
+        "examples": [],
+        "type": "DENY",
+        "inputAction": "BLOCK",
+        "outputAction": "BLOCK",
+        "inputEnabled": true,
+        "outputEnabled": true
+      }
+    ],
+    "tier": {
+      "tierName": "STANDARD"
+    }
+  },
+  "wordPolicy": {
+    "words": [],
+    "managedWordLists": [
+      {
+        "type": "PROFANITY",
+        "inputAction": "BLOCK",
+        "outputAction": "BLOCK",
+        "inputEnabled": true,
+        "outputEnabled": true
+      }
+    ]
+  },
+  "sensitiveInformationPolicy": {
+    "piiEntities": [
+      {
+        "type": "CREDIT_DEBIT_CARD_NUMBER",
+        "action": "BLOCK",
+        "inputAction": "BLOCK",
+        "outputAction": "BLOCK",
+        "inputEnabled": true,
+        "outputEnabled": true
+      },
+      {
+        "type": "CREDIT_DEBIT_CARD_CVV",
+        "action": "BLOCK",
+        "inputAction": "BLOCK",
+        "outputAction": "BLOCK",
+        "inputEnabled": true,
+        "outputEnabled": true
+      },
+      {
+        "type": "NAME",
+        "action": "ANONYMIZE",
+        "inputAction": "ANONYMIZE",
+        "outputAction": "ANONYMIZE",
+        "inputEnabled": true,
+        "outputEnabled": true
+      },
+      {
+        "type": "EMAIL",
+        "action": "ANONYMIZE",
+        "inputAction": "ANONYMIZE",
+        "outputAction": "ANONYMIZE",
+        "inputEnabled": true,
+        "outputEnabled": true
+      },
+      {
+        "type": "PHONE",
+        "action": "ANONYMIZE",
+        "inputAction": "ANONYMIZE",
+        "outputAction": "ANONYMIZE",
+        "inputEnabled": true,
+        "outputEnabled": true
+      }
+    ],
+    "regexes": []
+  },
+  "blockedInputMessaging": "This draft was blocked by the safety filter. Please write the reply yourself.",
+  "blockedOutputsMessaging": "This draft was blocked by the safety filter. Please write the reply yourself."
+}
